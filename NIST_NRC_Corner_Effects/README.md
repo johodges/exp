@@ -1,4 +1,13 @@
 # NIST/NRC Corner, Wall, and Cabinet Effects Experiments
+
+These data are taken from the following report:
+
+> K. McGrattan, M. Selepak and E. Hnetkovsky. The Influence of Walls, Corners and Enclosures on Fire Plumes. NIST Technical Note 1984, National Institute of Standards and Technology, Gaithersburg, Maryland, March 2018.
+
+The report is in the FDS validation test reports folder on Google Drive as `NIST_NRC_Corner_Wall_Cabinets.pdf`.
+
+The measurement files were added by K. McGrattan in July to September 2017, while the experiments were run and before the report was published. The derived files (HGL, Plume, HF) were added from August to November 2017. The data acquisition records they came from are not in this repository. Section 2.3 of the report describes the same files, column names, and reductions. The processing of each kind of file is described under [Processing](#processing) below.
+
 The data sets on this page are from large compartment experiments where a natural gas burner was positioned in a corner, against a wall, or inside steel cabinets of various geometries. In the case of the corner and wall, the burner was moved outward in stages until the corner or wall effect became negligible.
 
 The compartment was 11 m long, 7 m wide, and 3.8 m high. The long dimension of the compartment ran east-west. A 1.8 m wide, 2.4 m high door was centered on the east (short) wall. 
@@ -78,3 +87,49 @@ The test matrix is as follows:
 |  12    | None       | N/A        | N/A              | N/A                                | 50, 100, 200, 400      |
 
 ![alt text](https://github.com/firemodels/exp/blob/master/NIST_NRC_Corner_Effects/grill_drawing.png "Grill Drawing")
+
+## Processing
+
+### Measurement files
+
+`NIST_NRC_Corner_N00_kW.csv`, `NIST_NRC_Corner_300_kW_rep2.csv`, `NIST_NRC_Wall_N00_kW.csv`, and `NIST_NRC_Cabinet_Test_n.csv` have a header row and a units row (`s`, `C`, `kW`). Time starts at 0 s and runs in steps of 10 s to an end between 8000 s and 9210 s (corner and wall) or between 3590 s and 5400 s (cabinets). The temperatures have one decimal. These files are the source of the derived files below. Changes after they were added:
+
+- `NIST_NRC_Corner_300_kW_rep2.csv` was replaced in August 2017 (commit `8dc4164`, which also added the HGL and Plume files). The new time 0 s is the old time 160 s; the record now ends at 8520 s instead of 8680 s. Its line endings were changed in December 2017 (`b2207fb`).
+- Cabinet Test 3: `TC-ET-06` was replaced by NaN in September 2017 (`13f1e8e`, "Remove bad channel"). Before, it read 2388 °C at 0 s. The HGL file was recomputed in the same commit.
+- Cabinet Tests 1 to 6: the columns `STC-5` and `STC-6` were exchanged in September 2017 (`acbb535`, "Switch two data channels").
+- Cabinet Tests 4, 7, and 8: three to six consecutive values of `TC-Cab` were changed by up to 10 °C in November 2017 (`9f475e0`, at 3920 s to 3940 s in Test 4; `a147db4`, "Patch a few data sets", at 3000 s to 3050 s in Test 7 and 2800 s to 2820 s in Test 8). The reason is not recorded.
+
+### HGL files
+
+`Time` (s), `Height` (m), `T_lower` and `T_upper` (°C), with the same times as the measurement file. Section 2.3 of the report describes the method, which is the one in the FDS Validation Guide. A two-layer reduction of the West and East trees, equally weighted, with the thermocouples at 3.80 m (TC-01) down to 0.20 m (TC-13) and a ceiling height of 3.81 m, reproduces every file except Cabinet Test 3 within 0.02 m in height, 0.05 °C in `T_lower`, and 0.5 °C in `T_upper`, apart from the rows listed below. These inputs are not recorded; they are the ones that fit.
+
+- In the first two to six rows of each file `Height` is 3.81 m. The reduction gives 0.6 m to 3.3 m at these times. In Cabinet Tests 7 and 8 these values were edited by hand in September 2017 (`f626348`): the reduced heights (1.62 m to 2.84 m) at 0 s to 40 s were replaced by 3.81 m, except 3.20 m at 30 s in Test 8.
+- `NIST_NRC_Wall_200_kW_HGL.csv` has `T_upper` = −273.00 at 7880 s. The reduction gives 51.0 °C.
+- Cabinet Test 3: with `TC-ET-06` missing, the treatment used is not recorded. Interpolating it from `TC-ET-05` and `TC-ET-07` gives agreement within 0.05 m and 0.7 °C after the first rows.
+
+Spot check: the corner HGL files at 30 min, 60 min, and 120 min agree with Fig. 13 of the report (200 kW: 118 °C, 124 °C, 123 °C and 1.61 m, 1.47 m, 1.35 m).
+
+### Plume files (corner and wall)
+
+`Top Grid Avg`, `Mid Grid Avg`, and `Bot Grid Avg` (°C) are the maxima over the TC-AG, TC-BG, and TC-CG thermocouples. Section 2.3 of the report says each thermocouple was first given a 2 min running average. Section 3.2.1 says the values were averaged over a minute, with a footnote giving ±30 s.
+
+Taking the maximum over each level of a 12- or 13-point running mean of the 10 s data reproduces the files with a median difference of 0.3 °C to 1.9 °C. The window that fits is not the same in all files. It runs from *t* to *t* + 2 min in Corner 200 kW, Corner 400 kW, and Wall 200, 300, and 400 kW; from *t* − 2 min to *t* in Corner 300 kW; and from about *t* + 20 s in Corner 300 kW rep2. The actual averaging script is not recorded.
+
+- The first row is not consistent with the data: at 0 s, before ignition, the files give 60 °C to 166 °C, except Corner 300 kW (25.8 °C).
+- In the last few rows of each file the values rise or fall abruptly. For example, Corner 200 kW goes to 0.0 °C (top and middle) and 153 °C (bottom) from 9170 s. These rows are not consistent with the data either.
+- `NIST_NRC_Corner_300_kW_Plume.csv` runs to 8220 s, 120 s beyond the end of `NIST_NRC_Corner_300_kW.csv`. Corner 400 kW, Wall 200 kW, and Wall 400 kW have one row more than their measurement files, and Corner 300 kW rep2 has three rows fewer.
+
+### Plume files (cabinets)
+
+The cabinet Plume files, added in November 2017 (`d1bd1d4`), are not running averages. `Top Grid Avg` and `Mid Grid Avg` equal the maximum of the 29 TC-AG or TC-BG values in each row of the measurement file. `Bot Grid Avg` equals the maximum of the TC-CG values without positions 1, 7, 13, 19, and 25, the row just above the front edge of the cabinet. This holds for all 12 tests, including Tests 11 and 12, which have no cabinet.
+
+### HF files
+
+`NIST_NRC_Cabinet_Test_n_HF.csv` repeats the plate thermometer temperatures `PT-1` to `PT-8` (°C) of the measurement file and adds `HF-1` to `HF-8` (kW/m², one decimal). These are gauge heat fluxes from Eq. (3) of the report (Ingason and Wickström), with the constants listed there. The report takes the gas temperature near each plate from the tree thermocouples closest in height.
+
+The files were added in November 2017 (`9f475e0`) and recomputed the next day by J. Floyd (`30fcdc6`, "Correct HF for layer temp"). The current files agree best with a gas temperature equal to `T_upper` or `T_lower` of the HGL file, depending on whether the plate (1.4 m or 0.8 m) is above or below `Height`. Combined with a backward difference for the time derivative and *T*<sub>∞</sub> equal to the initial plate temperature, this gives a median difference of 0.05 kW/m² in Test 5. The 95th percentile is 0.46 kW/m², mostly for the lower plates. Neither the original nor the current version follows the report's definition exactly. The script used is not recorded. The FDS validation plots do not use the HF files.
+
+## Notes
+
+- The description above places TC-WT-01 and TC-ET-01 2 cm below a 3.8 m ceiling. The HGL files fit thermocouples at 3.80 m with a ceiling at 3.81 m slightly better than at 3.78 m with a ceiling at 3.80 m.
+- The FDS validation plots use the measurement files (trees, plate temperatures, `TC-Cab`), the HGL files, and the corner and wall Plume files.
