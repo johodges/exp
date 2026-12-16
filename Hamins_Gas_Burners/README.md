@@ -1,10 +1,18 @@
-## Hamins Gas Burner Experiments
+# Hamins Gas Burner Experiments
 
-#### Overview
+These data are documented in the following report:
+
+> A. Hamins. Energetics of Small and Moderate-Scale Gaseous Pool Fires. NIST Technical Note 1926, National Institute of Standards and Technology, Gaithersburg, Maryland, November 2016.
+
+The report is in the FDS validation test reports folder on Google Drive as `Hamins_Gas_Burners_Report.pdf`.
+
+The `.csv` files are the data files named in Appendix 1 of the report. They were supplied by the experimenter. They hold measured, time-averaged heat fluxes and are not digitized or reduced. The parameter tables below were written in June 2016, before the report was published, and differ from it in places. See [Notes on the Data Files](#notes-on-the-data-files).
+
+## Overview
 
 The heat flux from fires fueled by three different gases and three circular burners was measured by Anthony Hamins at NIST in the early 1990s. A number of reports describing the data are available (Hamins et al., 1996; Hamins, 2016). Complementary experiments were conducted for select cases (Tests P17 and P19 below), providing measurements of major gas species and soot concentrations, the gas-phase temperature, and the velocity along the pool centerline (Falkenstein-Smith et al., in preparation, 2020).
 
-#### Experimental Description
+## Experimental Description
 
 Experiments were conducted varying the fuel (methane, propane, acetylene) mass flux for fires burning in a quiescent environment in three circular burners (0.10 m, 0.35 m, and 1.00 m diameters) for heat release rates varying from approximately 1 kW to 100 kW.  Measurements were made of the time-averaged distributions of radiative heat flux emitted to the surroundings. These results were used to determine the radiative fraction, a parameter characterizing the fraction of energy lost to the surroundings. A number of other measurements were made, including heat feedback to the burner, and for some tests, the sensible enthalpy fraction transported by the fire plume via convection. 
 
@@ -18,11 +26,11 @@ The largest burner had a 1.00 m inner diameter, was 0.075 m deep, and had a wall
 
 Calibrated water-cooled radiometers were used to measure the radiative heat flux distribution along a cylindrical control surface surrounding the fire. The view angle of the heat flux gauges was measured to be approximately 150 degrees, somewhat smaller than a full hemisphere. About 10 water-cooled (2.5 cm diameter) total heat flux transducers were positioned along perpendicular axes aligned with the burner.  The first row of radiometers was positioned on a vertical axis located a distance R away from the fire. The radiometers were oriented horizontally facing the fire. The second row was oriented upwards, positioned along the radius on the plane aligned with the burner surface. The radiative flux typically drops off very quickly in the radial direction, whereas in the vertical direction, the flux peaks at a vertical location equal to approximately 50 % of the characteristic flame height and then drops to small values above the visible flame tip. The measured signal was time-averaged for about one min. The uncertainty (with a coverage factor of two) in the radiative flux measurement was 16 %, which took into account gauge calibration and signal (and background) variability.
  
-#### Results
+## Results
 
 The experimental parameters are listed in Tables 1-3, including the fire diameter (D), the mass buring rate (m), the radial position of the vertical radiometer array (R), the idealized heat release rate (HRR), the fraction of energy radiated outwards (Xr), the fraction of energy convected upwards into the plume (Xc), and the fraction of energy feedback to the burner (Xb), the combustion efficiency (Xa), and the name of the comma-delimited Data File containing the heat flux data. The Data File corresponding to each experiment provides the measured radiative heat flux along the radial axis, q"(r), and along the vertical axis, q"(z).  
 
-#### Table 1. Acetylene Parameters
+### Table 1. Acetylene Parameters
 
 | Test |	D (m) |	m (g/s) |	R (m) |	HRR (kW) |	 Xr	| Xc 	|  Xb	| Xa 	| Data File |
 | ---- |	---- |	------ |	----- |	------ |	---	| ---	| ---	| ---	| --------- |
@@ -47,7 +55,7 @@ The experimental parameters are listed in Tables 1-3, including the fire diamete
 
 (b) calculated value
 
-#### Table 2. Methane/Natural Gas Parameters
+### Table 2. Methane/Natural Gas Parameters
 
 | Test |	D (m) |	m (g/s) |	R (m)  |	HRR (kW) |	 Xr	| Xc (b)|  Xb	| Data File |
 | ---- |	----  |	------  |	-----  |	------   |	---	| ---	  | ---	| ---	      | 
@@ -86,7 +94,7 @@ The experimental parameters are listed in Tables 1-3, including the fire diamete
 
 (b) calculated value assuming Xa = 1
 
-#### Table 3. Propane Parameters
+### Table 3. Propane Parameters
 
 | Test |	D (m) |	m (g/s) |	R (m) |	HRR (kW) |	 Xr	| Xc (a)|  Xb	| Data File |
 | ---- |	---- |	------ |	----- |	------ |	---	| ---	| ---	| ---	| 
@@ -241,7 +249,44 @@ Table 10. Measured surface temperature for the 1.00 m diameter propane fire expe
 |P34	|607	|540	|397	|484 |
 
 
-####References
+## Provenance and Processing of the Data Files
+
+There are 80 data files: `A1`–`A16` (acetylene), `M1`–`M30` (methane and natural gas), and `P1`–`P34` (propane). Appendix 1 of TN 1926 lists them, and Appendix 3 plots them. Each file holds the time-averaged radiative heat flux distribution of one steady fire, so the files have no time column.
+
+- Row 1 holds the units and row 2 the column names. Short columns are padded with `NaN`.
+- `r` (m) is the distance from the burner axis of a downward-facing radiometer in the plane of the burner surface. `Q(r)` (kW/m²) is the flux it measured.
+- `z` (m) is the height above the burner surface of a radiometer in the vertical array, at the distance R from the axis listed in the tables. `Q(z)` (kW/m²) is the flux it measured. In the 1.00 m burner tests the lowest radiometer is slightly below the burner surface, at z = −0.017 m or −0.019 m.
+- `Qb` (kW) is the heat feedback to the burner. It is a single value in the first data row. It equals χb × ṁΔHc from Appendix 1 of TN 1926 for every file, to within rounding. A. Hamins added this column in September 2020 (commit `df8801c14`, "add heat feedback data point to last column in data files").
+
+History of the files:
+
+- A. Hamins committed the files in June 2016 to `Validation/Hamins_C2H2`, `Validation/Hamins_C3H8`, and `Validation/Hamins_CH4`. Each folder had its own README (`README_A.md`, `README_P.md`, `README_M.md`). In August 2016 the files were moved to `Hamins_Gas_Burners` (commit `081e1dc43`). In September 2016 the three READMEs were combined into this one (commit `982fcd3fe`). The parameter tables here are copied from those READMEs.
+- In August 2016 A. Hamins revised several methane files (commit `6de1b3244`, "slightly modified CH4 data files"):
+  - The radiometer positions of `M20`–`M23` were changed from those of `M24`–`M30` to those of the 1.00 m propane tests (for example `P28`).
+  - The fluxes in `M28`, which had been an exact copy of `M24`, were replaced.
+  - The first `r` of `M7` was changed from 0.243 m to 0.247 m.
+  - One point was added to `M9`.
+- In September 2020 line endings and stray trailing commas were cleaned up (commit `a6028a790`).
+- In October 2025 two malformed numbers were corrected:
+  - `0..33375` became `0.33375` in `A11` (commit `7468d46c0`).
+  - `0.0.1803` became `0.1803` in `P28` (commit `6d6e87d1f`).
+
+  Figures A3.5 and A3.27 of TN 1926 plot both of these points at about zero, so the report does not confirm the corrected values.
+- Before 2016 the methane data were kept in a different form. S. Hostikka added a spreadsheet, `Validation/Hamins_CH4/Experimental_Data/Hamins_CH4.xls`, in 2007. In 2008 it was replaced by `Hamins_CH4.csv`, which had positions in cm and selected tests side by side. Both were removed in August 2016 (commit `21d45a774`) when the current files were added.
+
+The FDS validation plots read `r`, `Q(r)`, `z`, and `Q(z)` directly, with no plot-time processing.
+
+## Notes on the Data Files
+
+- Spot check: the `Q(r)` and `Q(z)` values of `P25.csv` match Figure A3.26 of TN 1926.
+- Figure A3.1 of TN 1926 is captioned as a screenshot of `A6.csv`. The numbers it shows are those of `P25.csv`, not `A6.csv`.
+- `A1.csv` has `Nan` instead of `NaN` in one row.
+- The tables above differ from Appendix 1 of TN 1926 in the entries listed below, beyond rounding. In every one of these cases the `Qb` value in the data file agrees with TN 1926, not with the table above. The values from TN 1926 are in parentheses.
+  - Acetylene: A6 χr 0.10 (0.11); A15 χb 0.09 (0.080); χa of A8–A16 differs by 0.01 to 0.03, for example A10 0.92 (0.95).
+  - Methane: M1–M5 χr, χc, and χb differ by 0.01 to 0.03, for example M5 χr 0.17 (0.14); M13 χb 0.12 (0.040); M18 χc 0.73 (0.72); R of M20, M21, and M23 is 0.92, 0.81, and 0.79 m (1.00 m for all three); M20 χb 0.31 (0.30); M23 χb 0.12 (0.11); M25–M28 χc 0.65, 0.71, 0.74, 0.77 (0.71, 0.75, 0.77, 0.75); M25–M29 χb 0.28, 0.18, 0.16, 0.14, 0.12 (0.21, 0.16, 0.14, 0.12, 0.10).
+  - Propane: P16 χr 0.22 (0.28); P17 χr 0.28 (0.22); P18 χr 0.22 (0.28); P23 χr 0.31 (0.28); P27 D 0.35 m (1.00 m).
+
+## References
 
 1. Hamins, A., Energetics of Small and Moderate-Scale Gaseous Pool Fires, NIST TN 1926, National Institute of Standards and Technology, Gaithersburg, MD, November 2016.
 
