@@ -6,7 +6,7 @@ These data are taken from the following report:
 
 The report is in the FDS validation test reports folder on Google Drive as `Askervein_1983.pdf`, a scan. The same folder holds the report on the 1982 experiment, `Askervein_1982.pdf`: P.A. Taylor and H.W. Teunissen, *ASKERVEIN '82: Report on the September/October 1982 Experiment to Study Boundary-Layer Flow over Askervein, South Uist*, Report MSRB-83-8, November 1983. These files do not use it.
 
-Every file holds values averaged over turbulence run TU03-A (3 October 1983, 1200–1300); none is a time series. Most values are transcribed from the tables in Appendix A1 of the 1983 report. The speeds along lines AA and B are digitized from a figure. `SIGM_SPEED`, and `UPWASH` in the `_TU` files, are calculated from the tabulated values. The experiment is not described in the FDS Validation Guide. The rows of `fds/Utilities/Python/FDS_validation_dataplot_inputs.csv` that would plot these data are switched off (`s`) and point to files named `*_16m.csv`, which do not exist in this folder.
+Every file holds values averaged over turbulence run TU03-A (October 3, 1983, 1200–1300); none is a time series. Most values are transcribed from the tables in Appendix A1 of the 1983 report. The speeds along lines AA and B are digitized from a figure. `SIGM_SPEED`, and `UPWASH` in the `_TU` files, are calculated from the tabulated values. The experiment is not described in the FDS Validation Guide. The rows of `fds/Utilities/Python/FDS_validation_dataplot_inputs.csv` that would plot these data are switched off (`s`) and point to files named `*_16m.csv`, which do not exist in this folder.
 
 This README documents the generation of EXP csv files for the Askervein Hill series.
 
@@ -59,7 +59,7 @@ For AASW-AANE_TU03A_10m_TU.csv and CP_TU03A_FRG17m_tower_MF.csv SIGM_SPEED was o
 In the csv file UPWASH is in degrees relative to the UV plane, obtained UPWASH with UPWASH = atand(AVGw./(SPEED.^2 - AVGw.^2).^.5;);for comparison with FDS 
 On page 87, the location AASW50 MF is mislabled as AASW40. The EXP File corrects this.
 
-`MF` rows come from the FRG cup anemometers and `TU` rows from the Gill UVW anemometers. In `CP_TU03A_FRG17m_tower_MF.csv`, the 1.6, 3.0 and 7.4 m rows are the CP′ cups, which have no direction in the table. The 10 m row is the CP cup. `CP_TU03A_FRG17m_tower_TU.csv` holds the CP′ Gill anemometers at 5, 10 and 16 m. `AASW-AANE_TU03A_10m_TU.csv` has no point at 0 m. Until 5 August 2021 it had one, the CP′ 10 m Gill row, which was then removed (`c46b1318c`, "Fixed CP' tu mistaken for CP tu"). The report notes that the cup speeds at CP′ are about 9.8 % higher than the Gill speeds where the two overlap, and that no correction was made. None is made here.
+`MF` rows come from the FRG cup anemometers and `TU` rows from the Gill UVW anemometers. In `CP_TU03A_FRG17m_tower_MF.csv`, the 1.6, 3.0 and 7.4 m rows are the CP′ cups, which have no direction in the table. The 10 m row is the CP cup. `CP_TU03A_FRG17m_tower_TU.csv` holds the CP′ Gill anemometers at 5, 10 and 16 m. `AASW-AANE_TU03A_10m_TU.csv` has no point at 0 m. Until August 5, 2021, it had one, the CP′ 10 m Gill row, which was then removed (`c46b1318c`, "Fixed CP' tu mistaken for CP tu"). The report notes that the cup speeds at CP′ are about 9.8 % higher than the Gill speeds where the two overlap, and that no correction was made. None is made here.
 
 ## Reference site and hill top towers: `RS-HT_TU03A_50m_tower.csv`
 
@@ -70,7 +70,7 @@ The data in the file RS-HT_TU03A_50m_tower.csv is from Table A1.7 on page 103, d
 ## History
 
 - 2009: `Validation/Askervein_Hill` held `Table1.3_A_data.xls`, a transcription of Table A1.3 for runs TU03-A and TU03-B, and `plot_wind_data.m`, which compared the 10 m speeds on line A with FDS. Both were deleted in 2014 (`22c9c1b7c`, "Remove cases that have not been fully developed. Save back-up."). They can be read with `git show b92031803:Validation/Askervein_Hill/Experimental_Data/Table1.3_A_data.xls`. The spreadsheet agrees with page 70 of the report.
-- 27 October 2020: `Ask83_Fig4.3_TU03A_*.csv` (direction, speed amplification, rms velocities, *uw* along line A) were added (`e59936e7a`). Their irregular distances suggest they were digitized from Fig. 4.3. They were deleted on 3 June 2021 (`7eb479343`), when the current files replaced them.
+- October 27, 2020: `Ask83_Fig4.3_TU03A_*.csv` (direction, speed amplification, rms velocities, *uw* along line A) were added (`e59936e7a`). Their irregular distances suggest they were digitized from Fig. 4.3. They were deleted on June 3, 2021 (`7eb479343`), when the current files replaced them.
 - June to August 2021: the current files and this README were added by noellecrump2023.
 
 ## Notes

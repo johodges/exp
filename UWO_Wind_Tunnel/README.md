@@ -48,15 +48,15 @@ According to SS20 (Section 2.2.4), the pressure coefficients in the database are
 
 ## SS20 Test 7: `UWO_exp_<angle>_<line>.csv`
 
-The model is the 1:100 UWO model of the Texas Tech WERFL building (45 ft × 30 ft × 13 ft). According to the SS20 summary data sheet, it has 206 external taps, sampled at 500 Hz for 100 s at 22 wind angles in two upstream exposures. The files cover wind angles of 180° and 270°. `<line>` gives a coordinate in metres, with `p` for the decimal point. Judging from the names, the three `y` files (for example `-0p0296y`) are lines at constant *y*, and the `z` file (`0p0256z` or `0p0254z`) is a line at constant *z*. The starting point of each line is marked on the schematic drawing in the Validation Guide (Wind chapter). The lines have 9 to 16 taps, and the values are written to four decimals.
+The model is the 1:100 UWO model of the Texas Tech WERFL building (45 ft × 30 ft × 13 ft). According to the SS20 summary data sheet, it has 206 external taps, sampled at 500 Hz for 100 s at 22 wind angles in two upstream exposures. The files cover wind angles of 180° and 270°. `<line>` gives a coordinate in meters, with `p` for the decimal point. Judging from the names, the three `y` files (for example `-0p0296y`) are lines at constant *y*, and the `z` file (`0p0256z` or `0p0254z`) is a line at constant *z*. The starting point of each line is marked on the schematic drawing in the Validation Guide (Wind chapter). The lines have 9 to 16 taps, and the values are written to four decimals.
 
-The files were added on 3 August 2012 in `Validation/Wind/Experimental_Data` (`164bd43da`, "FDS Validation: add Wind experimental data files"). That folder was renamed `Wind_Engineering` in 2013, moved to the top level of this repository in 2016 and renamed `UWO_Wind_Tunnel` on 29 August 2018. The file names do not record which of the two exposures the data come from.
+The files were added on August 3, 2012, in `Validation/Wind/Experimental_Data` (`164bd43da`, "FDS Validation: add Wind experimental data files"). That folder was renamed `Wind_Engineering` in 2013, moved to the top level of this repository in 2016 and renamed `UWO_Wind_Tunnel` on August 29, 2018. The file names do not record which of the two exposures the data come from.
 
 ## SS21 Test 6: `ADW600o100D040a<angle>_line_<n>.csv`
 
 By the naming convention above, the model has a 6:12 roof slope, open exposure and a 1:100 scale, with a 40 ft eave height, case `a`, and wind angles of 0.0° (`a0000`) and 45.0° (`a0450`). The leakage letter `D` matches the "distributed leakage" of Test 6 in the SS21 summary data sheet. That sheet describes the model as a generic 125 ft × 80 ft building with a 6:12 gable roof, 701 external and 3 internal taps, sampled at 500 Hz for 100 s, at wind angles every 5° from 270° through 0° to 90°. Lines 1 to 4 have 35, 31, 28 and 15 taps. The positions are written to 1 mm and the coefficients to three decimals.
 
-The 0° files were added on 4 December 2018 (`773e2ac6f`) and the 45° files on 18 December 2018 (`0078826a5`).
+The 0° files were added on December 4, 2018 (`773e2ac6f`) and the 45° files on December 18, 2018 (`0078826a5`).
 
 ## Notes
 

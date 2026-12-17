@@ -6,7 +6,7 @@ These data are taken from the following report:
 
 The report is in the FDS validation test reports folder on Google Drive as `DelCo_Trainers_Test_Report.pdf`.
 
-NIST burned propane gas burners in two training structures at the Delaware County Emergency Services Training Center in Sharon Hill, Pennsylvania. Tests 2 to 6 were in the single-storey East Structure, and Tests 22 to 25 in the two-storey West Structure. The report keeps the original test numbers.
+NIST burned propane gas burners in two training structures at the Delaware County Emergency Services Training Center in Sharon Hill, Pennsylvania. Tests 2 to 6 were in the single-story East Structure, and Tests 22 to 25 in the two-story West Structure. The report keeps the original test numbers.
 
 - The `Test_N.csv` files are instrument records. They were committed in August 2016 without a record of where they came from, and have been edited since (see below).
 - The `_HGL.csv` files are reduced from them.

@@ -12,7 +12,7 @@ Shell Research ran four LNG BLEVE experiments at Spadeadam. The repo has Experim
 
 `Time` (s) and incident thermal radiation (kW/m²) at 100 m (`HF100`), and for Experiment 4 also at 40 m and 70 m (`HF40`, `HF70`). The second header row gives the units.
 
-- The curves were digitized from Figure 8 of the paper at 0.5 s intervals from 1.0 s to between 7.5 s and 9.0 s. The 100 m curves of all three experiments come from the right-hand graph. The 40 m, 70 m and 100 m curves of Experiment 4 come from the left-hand graph, labelled "Expt 4 – East Axis". The peaks here (17.0, 26.4 and 23.8 kW/m² at 100 m; 200 kW/m² at 40 m and 44.7 kW/m² at 70 m) agree with the figure.
+- The curves were digitized from Figure 8 of the paper at 0.5 s intervals from 1.0 s to between 7.5 s and 9.0 s. The 100 m curves of all three experiments come from the right-hand graph. The 40 m, 70 m and 100 m curves of Experiment 4 come from the left-hand graph, labeled "Expt 4 – East Axis". The peaks here (17.0, 26.4 and 23.8 kW/m² at 100 m; 200 kW/m² at 40 m and 44.7 kW/m² at 70 m) agree with the figure.
 - The time axis of Figure 8 is not defined in the paper. The paper gives event times with respect to the rupture of the vessel (Table 2), so t = 0 is presumably the rupture (inferred).
 - The radiometers had a 150° field of view. The paper does not say whether the incident radiation in Figure 8 is corrected for atmospheric absorption. Only its surface emissive power values are stated to be corrected.
 

@@ -18,13 +18,13 @@ The files here hold cone calorimeter heat release rate curves. They are not the 
 
 ### History in this repository
 
-- `aa367b3b2` (27 April 2023), "Add JH_NIJ material data": the original files. They have a 7.5 s step (0.9375 s for cardboard), full precision, and empty values after each test ends.
+- `aa367b3b2` (April 27, 2023), "Add JH_NIJ material data": the original files. They have a 7.5 s step (0.9375 s for cardboard), full precision, and empty values after each test ends.
 - `a6130c5d5`, "Reduce size of JH_FRA and JH_NIJ experiment data": all files were resampled to a 10 s step.
 - `51af06311`, "Fix entries near end which were affected by averaging": the values after each test ended were changed.
 - `a3f928865`, "Fix resolution of time averaged files": BlackPMMA, FRP, MDF, OSB, and white pine were returned to the original 7.5 s step, with HRRPUA rounded to 0.1 kW/m².
 - The current cardboard file is the original with times rounded to 0.1 s and HRRPUA rounded to 0.1 kW/m².
 - White spruce was not restored. It keeps the 10 s version, with two decimals.
-- `878e3e9a4` (28 April 2023): FRP, MDF, and OSB were renamed to lower case.
+- `878e3e9a4` (April 28, 2023): FRP, MDF, and OSB were renamed to lower case.
 
 ## Notes
 

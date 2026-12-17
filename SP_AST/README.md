@@ -19,7 +19,7 @@ The reports are in the FDS validation test reports folder on Google Drive as `SP
 
 `SP_AST_Test_1_exp.csv`, `SP_AST_Test_2_exp.csv`, `SP_AST_Test_3_exp.csv`
 
-Three tests in the ISO 9705 room (3.6 m × 2.4 m × 2.4 m high) with a 450 kW gas burner and a steel beam hung 20 cm below the ceiling along the centre of the room. Test 1 used a hollow square section beam, and Tests 2 and 3 an I-beam. The burner was in a corner in Tests 1 and 2 and in the centre near the rear wall, under the beam, in Test 3. According to the report, the burner was turned off after 30 min in Tests 1 and 2, and in Test 1 a fan in the doorway was started after 40 min.
+Three tests in the ISO 9705 room (3.6 m × 2.4 m × 2.4 m high) with a 450 kW gas burner and a steel beam hung 20 cm below the ceiling along the center of the room. Test 1 used a hollow square section beam, and Tests 2 and 3 an I-beam. The burner was in a corner in Tests 1 and 2 and in the center near the rear wall, under the beam, in Test 3. According to the report, the burner was turned off after 30 min in Tests 1 and 2, and in Test 1 a fan in the doorway was started after 40 min.
 
 Columns (the names follow the notation of Appendix A of the report; the `Cn-` prefix is carried over from the original record headers):
 
@@ -50,7 +50,7 @@ Columns, using the notation of Appendix A of the report:
 
 - `Time` (s), every 15 s, to 1560 s (heptane), 2265 s (diesel 1.1 m) and 1410 s (diesel 1.9 m). One step in the heptane file is 14 s and the next 16 s.
 - The height in each name (`1m` to `5m`) is measured along the column. The lower end of the column was 20 cm above the pool surface at the start of each test, and Table 2 of the report gives the same heights as 1.2 m to 5.2 m above the fuel surface.
-- `pos1` to `pos4` are positions around the column, 90° apart. According to the report, the flames tilted towards position 1, and position 2 faced a mineral wool board.
+- `pos1` to `pos4` are positions around the column, 90° apart. According to the report, the flames tilted toward position 1, and position 2 faced a mineral wool board.
 - `PT`: standard plate thermometer. `SPT`: plate thermometer embedded in the column (positions 2 and 4 at 2 m and 4 m).
 - `gas (0.25)` and `gas (0.50)`: thermocouples for gas temperature (TC25 and TC50 in the report). `gas 3m pos5` and `gas 5m pos5` have no size in the name.
 - `steel ... upper` and `steel ... lower`: steel temperature above and below the PT at 2 m and 4 m. `steel 1m pos1` etc.: steel temperature at 1 m, 3 m and 5 m.

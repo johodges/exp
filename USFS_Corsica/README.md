@@ -10,7 +10,7 @@ Six fires spread over a 1 m wide by 2 m long bed of *Pinus pinaster* needles, an
 
 `Case_<n>_<slope>_hrr.csv` has columns `Time` (s) and `HRR` (kW), every 5 s from t = 0. The HRR is written to 0.1 kW. It starts at 0 kW (1 kW in `Case_1_20`) and returns to nearly zero at the end of the file (495 s to 700 s). The peak values are 48.8, 100.4 and 155.4 kW on the flat bed and 100.2, 269.0 and 344.6 kW on the 20° slope, for Cases 1, 2 and 3. The time base (what t = 0 marks) is not documented. The uniform 5 s spacing does not show whether the values were resampled from the calorimeter records or digitized from figures.
 
-The first version of each file (`0acbccc12`, 26 June 2019) held a five-point placeholder ramp, for example 0, 50, 40, 50 and 3 kW at 0, 10, 50, 500 and 600 s for `Case_1_0`. The current 5 s data replaced it on 11 September 2019 (`a639921e2`, "USFS_Corsica: Add HRR data").
+The first version of each file (`0acbccc12`, June 26, 2019) held a five-point placeholder ramp, for example 0, 50, 40, 50 and 3 kW at 0, 10, 50, 500 and 600 s for `Case_1_0`. The current 5 s data replaced it on September 11, 2019 (`a639921e2`, "USFS_Corsica: Add HRR data").
 
 ## Rate of spread
 
@@ -22,4 +22,4 @@ The first version of each file (`0acbccc12`, 26 June 2019) held a five-point pla
 | 2 | 4.7 mm/s | 14.8 mm/s |
 | 3 | 5.6 mm/s | 16.2 mm/s |
 
-The line is not a measured front trajectory. It runs past the 2 m length of the bed. The validation plots show only 0 s to 600 s and 0 m to 2 m. The files were added on 10 September 2019 (`350ef5dfb`, "USFS/Corsica RoS measurements").
+The line is not a measured front trajectory. It runs past the 2 m length of the bed. The validation plots show only 0 s to 600 s and 0 m to 2 m. The files were added on September 10, 2019 (`350ef5dfb`, "USFS/Corsica RoS measurements").

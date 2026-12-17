@@ -22,7 +22,7 @@ None of the files is a raw instrument record. The `TestCase` files are averaged 
 
 ## Boeing 707 tests 1 to 3: TestCase1_FAA_EXPDATA.csv, TestCase2_FAA_EXPDATA.csv, TestCase3_FAA_EXPDATA.csv
 
-The first row gives the column names and the second the units. `Time` (s) runs from 0 to 300 s at 1 s intervals. The fire locations of Tests 1, 2 and 3, and the positions of the ceiling thermocouples, beams and heat flux gauges, are drawn in the figure labelled `FAA_Cargo_probe_locations` in the Ceiling Jet chapter of the FDS Validation Guide.
+The first row gives the column names and the second the units. `Time` (s) runs from 0 to 300 s at 1 s intervals. The fire locations of Tests 1, 2 and 3, and the positions of the ceiling thermocouples, beams and heat flux gauges, are drawn in the figure labeled `FAA_Cargo_probe_locations` in the Ceiling Jet chapter of the FDS Validation Guide.
 
 - `TC1` to `TC40`: ceiling thermocouples, about 4 cm below the ceiling (Validation Guide). Unit row `Avg. K`.
 - `TCT1(1')` to `TCT4(4')`: thermocouples at 1 ft to 4 ft; the FDS inputs put the corresponding devices at 0.30, 0.61, 0.91 and 1.22 m above the floor. Unit row `Avg. K`.
@@ -36,10 +36,10 @@ Every temperature, heat flux and gas column is zero at t = 0, and the CO₂ valu
 
 Processing recorded in the git history (all by K. McGrattan):
 
-- 29 Mar 2013, files added ("Add FAA_Cargo_Compartments"). The original units were % light transmission per foot (`Avg. % LT/ft`), ppm, and W/m².
-- 8 Apr 2013 ("Misc edits to FAA Cargo cases"): the gas columns were divided by 10⁶ (ppm to mol/mol), and `HF1o` and `HF2o` were divided by 1000 (W/m² to kW/m²).
-- 11 Apr 2013 ("Latest FAA Cargo results"): the light transmission columns were renamed `LT_*` and converted from %/ft to %/m, T_m = 100 (T_ft/100)^(1/0.3048), and written with two decimals. This was checked by repeating the conversion: every value agrees within 0.005. Blake defines percent light transmission per foot as 100 (I/I₀)^(1/D), with D the path length in feet; the Validation Guide defines %/m the same way with L in metres. Values slightly above 100 (e.g. 100.33 at t = 0 for `LT_Mid` in Test 1) come from the original values above 100 %/ft.
-- 22 Nov 2026 (`cf709ed76`, "Add Extinction Coefficient"): the six `K_*` columns were appended, with unit row `1/m` and four decimals. They equal −ln(T/100), with T the `LT_*` value, and are 0 where T is above 100 (13, 40 and 21 values in Tests 1, 2 and 3). Recomputed from the `LT_*` columns they agree within 0.0003 1/m, the error expected from the two-decimal rounding of `LT_*`. The same commit rewrote some `LT_*` values without trailing zeros (100.00 became 100) but changed no value.
+- Mar 29, 2013, files added ("Add FAA_Cargo_Compartments"). The original units were % light transmission per foot (`Avg. % LT/ft`), ppm, and W/m².
+- Apr 8, 2013 ("Misc edits to FAA Cargo cases"): the gas columns were divided by 10⁶ (ppm to mol/mol), and `HF1o` and `HF2o` were divided by 1000 (W/m² to kW/m²).
+- Apr 11, 2013 ("Latest FAA Cargo results"): the light transmission columns were renamed `LT_*` and converted from %/ft to %/m, T_m = 100 (T_ft/100)^(1/0.3048), and written with two decimals. This was checked by repeating the conversion: every value agrees within 0.005. Blake defines percent light transmission per foot as 100 (I/I₀)^(1/D), with D the path length in feet; the Validation Guide defines %/m the same way with L in meters. Values slightly above 100 (e.g. 100.33 at t = 0 for `LT_Mid` in Test 1) come from the original values above 100 %/ft.
+- Nov 22, 2026 (`cf709ed76`, "Add Extinction Coefficient"): the six `K_*` columns were appended, with unit row `1/m` and four decimals. They equal −ln(T/100), with T the `LT_*` value, and are 0 where T is above 100 (13, 40 and 21 values in Tests 1, 2 and 3). Recomputed from the `LT_*` columns they agree within 0.0003 1/m, the error expected from the two-decimal rounding of `LT_*`. The same commit rewrote some `LT_*` values without trailing zeros (100.00 became 100) but changed no value.
 
 Between 2013 and 2026 the files were only moved, in August 2016, from `Validation/FAA_Cargo_Compartments/Experimental_Data` to this folder.
 
@@ -58,11 +58,11 @@ Same layout as Tests 1 to 3. `Time` (s) runs from 0 to 180 s at 2 s intervals. T
 - `LT_Fwd`, `LT_Mid`, `LT_Aft`, `LT_5ft` (%/m).
 - `Fwd Pan CO`, `Aft Pan CO`, `TC5 CO`, `Fwd Pan CO2`, `Aft Pan CO2`, `TC5 CO2` (mol/mol, written with six decimals).
 
-It was added on 29 Mar 2013 with the original names (`5' Smoke`, `Avg CO Fwd pan (ppm)` and so on) in %/ft and ppm. On 16 Apr 2013 ("Add Test 4 for FAA_Cargo") the same conversions to %/m and mol/mol were applied; checked by repeating them. The compartment, fire location and instrument positions of Test 4 are not documented. No FDS input or dataplot line uses this file.
+It was added on Mar 29, 2013, with the original names (`5' Smoke`, `Avg CO Fwd pan (ppm)` and so on) in %/ft and ppm. On Apr 16, 2013 ("Add Test 4 for FAA_Cargo") the same conversions to %/m and mol/mol were applied; checked by repeating them. The compartment, fire location and instrument positions of Test 4 are not documented. No FDS input or dataplot line uses this file.
 
 ## Boeing 747 overhead area: FAA_2018_747_TC_EXPDATA.csv
 
-Ceiling temperatures (°C) in the cabin overhead area of the Boeing 747-SP test article, for an 11 kW propane burner at the forward location of the Guo et al. report. The burner centre was 1.25 m from the front panel and 2 m from the near edge. The file was added by R. McDermott on 5 Apr 2018 ("add 747 2018 exp data").
+Ceiling temperatures (°C) in the cabin overhead area of the Boeing 747-SP test article, for an 11 kW propane burner at the forward location of the Guo et al. report. The burner center was 1.25 m from the front panel and 2 m from the near edge. The file was added by R. McDermott on Apr 5, 2018 ("add 747 2018 exp data").
 
 There is one header row, `t (s)`, `TC 1` … `TC 58`, and no units row. `t` runs from −61 s to 300 s at 1 s intervals, so t = 0 is ignition. `TC 24` is missing; why is not recorded. According to the report:
 
@@ -87,7 +87,7 @@ The first row gives the names (`Time`, `T1` … `T58`; `T01` … `T58` in the re
 
 History and processing:
 
-- On 16 Oct 2019, GitHub user hqguo uploaded these files as `.xlsx` and `.csv` at 1 s intervals ("updated B747 fire tests"). The `.xlsx` files were deleted the same day. They can be read from commit `e737ab9ca` of the exp repository. Each has a single sheet of numbers with no formulas or comments, and holds the same values as the uploaded `.csv` (differences below 10⁻⁷ °C). So they do not record how the data were averaged.
+- On Oct 16, 2019, GitHub user hqguo uploaded these files as `.xlsx` and `.csv` at 1 s intervals ("updated B747 fire tests"). The `.xlsx` files were deleted the same day. They can be read from commit `e737ab9ca` of the exp repository. Each has a single sheet of numbers with no formulas or comments, and holds the same values as the uploaded `.csv` (differences below 10⁻⁷ °C). So they do not record how the data were averaged.
 - Later that day K. McGrattan reduced the files ("FAA Cargo: Reduce file size"). Each value at t = 0, 10, 20 … s is the mean of the 1 s values from t − 9 s to t, rounded to 0.1 °C; at t = 0 it is the single value at 0 s. This was checked by repeating the reduction from the uploaded files: all values agree exactly.
 
 The temperatures are not shifted to a baseline. They start near 27.8 °C in the two forward tests and 22 °C in the rear test, the ambient temperatures used in the corresponding FDS inputs. Time 0 is not ignition: in the uploaded 1 s data, the first thermocouple to rise more than 2 °C above its starting value does so at 34 s (`Front11kw`), 45 s (`Front5.5kw`) and 39 s (`Rear11kw`). The ignition time is not recorded.

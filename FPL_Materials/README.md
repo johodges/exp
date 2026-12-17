@@ -25,9 +25,9 @@ One spreadsheet per test (for example `697a.xls`) is kept in J. Hodges's public 
 
 ## Processing
 
-The current files are from fds/exp commit `8199ecad2` (1 June 2023, "Update FPL data to cleaner processing"), renamed in `b0302f79d` ("Remove % from name"). The script that made them was not committed anywhere.
+The current files are from fds/exp commit `8199ecad2` (June 1, 2023, "Update FPL data to cleaner processing"), renamed in `b0302f79d` ("Remove % from name"). The script that made them was not committed anywhere.
 
-The first version (`4c5756d77`, 13 May 2023, and `fdfb3dbd8`, "Reduce precision") was produced by `scripts/process_fpl_data.py` in the materials repository. The copies in `../Scaling_Pyrolysis/FPL_*.csv` are identical to that first version to within 1e-13. That script:
+The first version (`4c5756d77`, May 13, 2023, and `fdfb3dbd8`, "Reduce precision") was produced by `scripts/process_fpl_data.py` in the materials repository. The copies in `../Scaling_Pyrolysis/FPL_*.csv` are identical to that first version to within 1e-13. That script:
 
 1. Reads the HRR column of each test and sets negative values, and values before the reported `Time to Sustained Ignition`, to 0.
 2. Interpolates each test onto a 1 s grid and applies a 41-point moving average.

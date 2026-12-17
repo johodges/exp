@@ -6,7 +6,7 @@ These data are taken from the following paper:
 
 The paper is not in the Google Drive folder, and none of the values were checked against it.
 
-Ranz and Marshall measured the evaporation of single drops of water and benzene suspended in still or moving dry air. The files hold the evaporation rates of the tests in Tables 1 to 4 of the paper and the diameter history of the drop in Fig. 8. J. Floyd added all five files on 18 February 2020 (commit `dc47b1cef`, "Add Ranz-Marshall data"). The commit records nothing about how the values were obtained.
+Ranz and Marshall measured the evaporation of single drops of water and benzene suspended in still or moving dry air. The files hold the evaporation rates of the tests in Tables 1 to 4 of the paper and the diameter history of the drop in Fig. 8. J. Floyd added all five files on February 18, 2020 (commit `dc47b1cef`, "Add Ranz-Marshall data"). The commit records nothing about how the values were obtained.
 
 ## Tables 1–4: `Ranz_Marshall_Table_1.csv` to `Ranz_Marshall_Table_4.csv`
 

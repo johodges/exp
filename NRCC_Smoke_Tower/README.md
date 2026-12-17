@@ -14,7 +14,7 @@ The tower itself is described in:
 
 All three are in the FDS validation test reports folder on Google Drive as `NRCC_Smoke_Tower_Yang_Masters_Thesis_2008.pdf` (the Wang thesis), `NRCC_Smoke_Tower_Tyson_Masters_Thesis_2015.pdf` and `NRCC_Smoke_Tower_Report_512_1987.pdf`.
 
-The four tests, BK-R, CMP-R, CLC-I-R and CLC-II-R, used a propane burner on the fire floor to reproduce the temperatures of earlier fires of real fuel packages (BK, CMP, CLC-I, CLC-II). `BK-R.csv`, `CMP-R.csv`, `CLC-I-R.csv` and `CLC-II-R.csv` are time histories of the measurements. The `*_HGL.csv` files are reduced from them. Who prepared the measurement files, and from what original records, is not recorded: they were committed by K. McGrattan on 1 Sep 2015 ("Commit NRCC_Smoke_Tower results"), at the time the FDS inputs based on Tyson's dissertation (`TITLE='PJTyson MSc Dissertation'`) were added.
+The four tests, BK-R, CMP-R, CLC-I-R and CLC-II-R, used a propane burner on the fire floor to reproduce the temperatures of earlier fires of real fuel packages (BK, CMP, CLC-I, CLC-II). `BK-R.csv`, `CMP-R.csv`, `CLC-I-R.csv` and `CLC-II-R.csv` are time histories of the measurements. The `*_HGL.csv` files are reduced from them. Who prepared the measurement files, and from what original records, is not recorded: they were committed by K. McGrattan on Sep 1, 2015 ("Commit NRCC_Smoke_Tower results"), at the time the FDS inputs based on Tyson's dissertation (`TITLE='PJTyson MSc Dissertation'`) were added.
 
 ## Test records: BK-R.csv, CMP-R.csv, CLC-I-R.csv, CLC-II-R.csv
 
@@ -42,12 +42,12 @@ Spot checks against the Wang thesis: the peak HRR is 2565.5 kW at 240 s in CLC-I
 
 This was checked by repeating the reduction for all four tests: every value agrees with the files to within 0.01. With a ceiling height of 3.3 m instead, the fire-room upper-layer temperatures would be up to about 5 °C lower. `T_lower` is the lowest thermocouple of each tree.
 
-The fire-room files were added on 14 Sep 2015 ("Add layer calculation for NRCC_Smoke_Tower") and the vestibule files on 25 Sep 2015. Only `T_upper` is plotted in the FDS Validation Guide.
+The fire-room files were added on Sep 14, 2015 ("Add layer calculation for NRCC_Smoke_Tower") and the vestibule files on Sep 25, 2015. Only `T_upper` is plotted in the FDS Validation Guide.
 
 ## Notes
 
 - Tyson gives the ceiling height of the ground and first (fire) floor apartments as 3300 mm, and the FDS Validation Guide gives the first two floors as 3.4 m slab to slab. The reason for the 3.6 m used in the fire-room layer reduction, for both the measurements and FDS, is not recorded.
-- On 10 Sep 2015 ("Rework NRCC_Smoke_Tower input files") the `HRR` column of `CLC-II-R.csv` was replaced; no other column of any file changed. In the earlier version the rise to the 3372 kW peak occurred about 150 s later and some intermediate values were different. The commit message does not explain the change; the present timing agrees with Wang's peak at 385 s.
-- On 15 Jun 2016 the line endings of the four test records were normalized ("normalize line endings").
+- On Sep 10, 2015 ("Rework NRCC_Smoke_Tower input files") the `HRR` column of `CLC-II-R.csv` was replaced; no other column of any file changed. In the earlier version the rise to the 3372 kW peak occurred about 150 s later and some intermediate values were different. The commit message does not explain the change; the present timing agrees with Wang's peak at 385 s.
+- On Jun 15, 2016, the line endings of the four test records were normalized ("normalize line endings").
 - Floor numbering: the comments in the FDS inputs call the fire floor "Floor 2" and the floor below it "Ground Floor"; Tyson calls the fire floor the first floor.
 - The Google Drive file `NRCC_Smoke_Tower_Yang_Masters_Thesis_2008.pdf` is the thesis of Yan Wang; "Yang" in the file name is not the author's name.

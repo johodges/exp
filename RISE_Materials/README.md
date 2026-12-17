@@ -28,7 +28,7 @@ Each export has three sections:
 
 ## Processing
 
-The files were added in commit `d4aee5730` (24 May 2023, "Add RISE cone calorimeter data."), and `%` was removed from the names in `b0302f79d` (13 June 2023). The 2023 script was not committed.
+The files were added in commit `d4aee5730` (May 24, 2023, "Add RISE cone calorimeter data."), and `%` was removed from the names in `b0302f79d` (June 13, 2023). The 2023 script was not committed.
 
 The materials repository contains a later version of the same processing, `scripts/process_rise_database.py`. Its output matches these files (see the spot check below). That script:
 

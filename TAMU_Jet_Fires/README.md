@@ -10,7 +10,7 @@ The tests are also described in Section 4.2.1 of the following report, which doc
 
 Neither document is in the FDS validation test reports folder on Google Drive. The paper could not be obtained for this review, so the values have not been checked against it. SAND2026-19311 describes the tests but tabulates no heat flux or flame data. Where the values were taken from is not documented.
 
-Texas A&M University ran propane jet fires at the Brayton Fire Training Field. The repo has the horizontal vapor releases of test series 3, Tests 16, 17, 18 and 19. These are the tests that SAND2026-19311 includes in its database. In Test 19 the flow rate was changed in steps, each held for 50 s. The steps are labelled 19a to 19f, at mass flow rates from 0.016 to 0.11 kg/s (SAND2026-19311, Table 4-33).
+Texas A&M University ran propane jet fires at the Brayton Fire Training Field. The repo has the horizontal vapor releases of test series 3, Tests 16, 17, 18 and 19. These are the tests that SAND2026-19311 includes in its database. In Test 19 the flow rate was changed in steps, each held for 50 s. The steps are labeled 19a to 19f, at mass flow rates from 0.016 to 0.11 kg/s (SAND2026-19311, Table 4-33).
 
 ## Heat flux (`TAMU_TNN.csv`)
 

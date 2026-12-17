@@ -39,5 +39,5 @@ The files hold measured mass loss rates on a 10 s time base, rounded to four dec
 
 ## Notes
 
-- All 20 files were added in one commit, `7e4061c77` (3 April 2015, "FDS Validation: Add UMD_Polymer cases and write-up."). They were moved here from `Validation/UMD_Polymers/Experimental_Data` in August 2016 (`7257e993f`). Their content has not been changed since.
+- All 20 files were added in one commit, `7e4061c77` (April 3, 2015, "FDS Validation: Add UMD_Polymer cases and write-up."). They were moved here from `Validation/UMD_Polymers/Experimental_Data` in August 2016 (`7257e993f`). Their content has not been changed since.
 - The Validation Guide notes a change made for Kydex, which intumesces. Its surface moved closer to the heater during the tests, so the heat fluxes used in the simulations were changed slightly from the nominal 30, 50, and 70 kW/m². The data files still carry the nominal values.

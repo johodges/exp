@@ -78,8 +78,8 @@ The script writes `fsri_spec_file.csv` in the directory it is run from, and the 
 
 ## Notes
 
-- The files were added on 13 May 2023 (commits `7420f7e20` and `3f4f6dcc1`, the second reducing the precision). They were regenerated with the present script on 1 June 2023 (`9c9fb5387`, "Update FSRI_Materials process with improved data processing").
-- **Spot check.** `FSRI_PMMA-50.csv` was recomputed from the three FSRI Scan and Scalar files (R1 to R3, 26 August 2021) by following steps 3 to 6.
+- The files were added on May 13, 2023 (commits `7420f7e20` and `3f4f6dcc1`, the second reducing the precision). They were regenerated with the present script on June 1, 2023 (`9c9fb5387`, "Update FSRI_Materials process with improved data processing").
+- **Spot check.** `FSRI_PMMA-50.csv` was recomputed from the three FSRI Scan and Scalar files (R1 to R3, August 26, 2021) by following steps 3 to 6.
   - Ignition time: the replicate ignition times are 37.0 s, 38.0 s, and 37.2 s. Their median, 37.21 s, matches the file.
   - Peak: the smoothed mean has a peak of 1257 kW/m², against 1252.1 kW/m² in the file after resampling.
   - The Scalar files report `TIME TO IGN` = 30 s to 30.75 s. The ignition time in these files is the later, energy-based time from step 5.

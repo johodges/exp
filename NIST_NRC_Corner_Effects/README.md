@@ -49,13 +49,13 @@ In these experiments, two different mock steel cabinets were used. Each cabinet 
 ![alt text](https://github.com/firemodels/exp/blob/master/NIST_NRC_Corner_Effects/Cabinet_3x3x7.png "Large Cabinet")
 ![alt text](https://github.com/firemodels/exp/blob/master/NIST_NRC_Corner_Effects/Cabinet_2x2x7.png "Medium Cabinet")
 
-In the first set of experiments (1-6), the large cabinet was positioned with its front opening facing eastward towards the opening of the test compartment. Its left side was 1.8 m (6 ft) from the south wall and its front side was 5.8 m (19 ft 2 in) from the east wall. Two 0.3 m by 0.3 m natural gas burners were placed side by side in the cabinet from the perspective of the cabinet front opening. For the closed door tests, the heat release rate was initially 50 kW for 30 min, then it was increased to 100 kW for 15 min, 200 kW for 15 min, and 400 kW for 15 min. For the open door tests, the heat release rate was initially 200 kW for 15 min, 400 kW for 15 min, 700 kW for 15 min, and 1000 kW for 5 min.
+In the first set of experiments (1-6), the large cabinet was positioned with its front opening facing eastward toward the opening of the test compartment. Its left side was 1.8 m (6 ft) from the south wall and its front side was 5.8 m (19 ft 2 in) from the east wall. Two 0.3 m by 0.3 m natural gas burners were placed side by side in the cabinet from the perspective of the cabinet front opening. For the closed door tests, the heat release rate was initially 50 kW for 30 min, then it was increased to 100 kW for 15 min, 200 kW for 15 min, and 400 kW for 15 min. For the open door tests, the heat release rate was initially 200 kW for 15 min, 400 kW for 15 min, 700 kW for 15 min, and 1000 kW for 5 min.
 
 In the second set of experiments (7-10), the medium-sized cabinet was positioned so that its front was the same distance from the east wall as the large cabinet, and its left side was 2.0 m (6.5 ft) from the south wall. A single 30 cm by 30 cm gas burner was centered within. For the closed door tests, the heat release rate was 25 kW, 50 kW, 100 kW, and 200 kW, each for 15 min. For the open door tests, the heat release rate was 40 kW, 80 kW, 200 kW, and 325 kW, each for 15 min.
 
 In the third set of experiments (11-12), the cabinet was removed, and two 30 cm burners were spaced 0.9 m (3 ft) apart, edge to edge, as if separated by the large cabinet. One of the burners was centered under the array of thermocouples. Both burners were 2 m from the south wall. These experiments used the same heat release rate sequence as the open and closed door large cabinet experiments. In these experiments, the plate thermometers were positioned 60 cm from the edge of one of the two burners. Plates 1, 2, 3, 4, 7 and 8 were positioned around the west burner, with similar orientations as they had when the cabinet was present. That is, Plates 1 and 2 faced northward; Plates 3 and 4 faced eastward; Plates 7 and 8 faced southward. Plates 5 and 6 were positioned 60 cm from the edge of the east burner, facing westward.
 
-The data files for these experiments are labelled, `NIST_NRC_Cabinet_Test_n.csv`. These files contain the same measurement positions as the corner and wall experiments, with the following additional measurements: 
+The data files for these experiments are labeled, `NIST_NRC_Cabinet_Test_n.csv`. These files contain the same measurement positions as the corner and wall experiments, with the following additional measurements: 
 
    * PT-1 through PT-8 are plate thermometers positioned 0.6 m (2 ft) from each side of the cabinet at heights of 0.8 m (2.5 ft) and 1.4 m (4.5 ft). PT-1 is the upper plate on the left side. PT-2 is lower left. PT-3 is upper back. PT-4 is lower back. PT-5 is upper front. PT-6 is lower front. PT-7 is upper right. PT-8 is lower right. The files labeled `NIST_NRC_Cabinet_Test_n_HF.csv` contain estimates of the heat flux to the plates based on Wickstrom's analysis.
 
@@ -65,9 +65,9 @@ The data files for these experiments are labelled, `NIST_NRC_Cabinet_Test_n.csv`
    
 The three dimensional array of thermocouples used in the wall and corner experiments was positioned over the front of the cabinet, such that TC positions 1, 7, 13, 19, and 25 in the diagram shown above were just above the upper front edge of the cabinet.
 
-The hot gas layer (HGL) temperature and height have been calculated from the east and west TC trees, and the results can be found in the files labelled, `NIST_NRC_Cabinet_Test_n_HGL.csv`.
+The hot gas layer (HGL) temperature and height have been calculated from the east and west TC trees, and the results can be found in the files labeled, `NIST_NRC_Cabinet_Test_n_HGL.csv`.
 
-The maximum temperature at each level of the three-tiered thermocouple array can be found in the files labelled, `NIST_NRC_Cabinet_Test_n_Plume.csv`.
+The maximum temperature at each level of the three-tiered thermocouple array can be found in the files labeled, `NIST_NRC_Cabinet_Test_n_Plume.csv`.
    
 The test matrix is as follows:
 

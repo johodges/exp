@@ -18,9 +18,9 @@ Each section below lists the dataplot entry for the files (`fds/Utilities/Python
 - Dataplot: HDPE 9 mm, HIPS 9 mm, and PMMA 8.5 mm, "Gas. App. at 50 kW/m²".
 - Source: Stoliarov et al. (2009).
 - The Validation Guide (Burning Rate chapter, non-charring polymers) says the heat flux was 52 kW/m², with a 1 cm layer of insulation under the sample.
-- Added in `3694e6ac5` (25 April 2011, "Add FAA_Polymers results.").
+- Added in `3694e6ac5` (April 25, 2011, "Add FAA_Polymers results.").
 
-The same commit deleted `TKG497.csv`, which had been added two weeks earlier in `01fdb520e`. That file was a 0.5 s gasification record with the columns time, mass (g), d*M*/d*t* (g/s), normalized mass, and MLR (kg/(m²·s)). The initial mass was 65.9 g and the MLR column implies an area of 0.0064 m². Each value in `PMMA.csv` is the mean of the ten `TKG497` MLR samples in the preceding 5 s. The agreement is exact up to 100 s and within 2 % afterwards. So `PMMA.csv` appears to be a 5 s average of test TKG497. No raw records for HDPE or HIPS are in the repository.
+The same commit deleted `TKG497.csv`, which had been added two weeks earlier in `01fdb520e`. That file was a 0.5 s gasification record with the columns time, mass (g), d*M*/d*t* (g/s), normalized mass, and MLR (kg/(m²·s)). The initial mass was 65.9 g and the MLR column implies an area of 0.0064 m². Each value in `PMMA.csv` is the mean of the ten `TKG497` MLR samples in the preceding 5 s. The agreement is exact up to 100 s and within 2 % afterward. So `PMMA.csv` appears to be a 5 s average of test TKG497. No raw records for HDPE or HIPS are in the repository.
 
 ## Complex non-charring polymers, gasification (`PP.csv`, `PA66.csv`, `POM.csv`, `PET.csv`)
 
@@ -30,15 +30,15 @@ The same commit deleted `TKG497.csv`, which had been added two weeks earlier in 
 
   > S.I. Stoliarov, R.E. Lyon, and G.T. Linteris. Prediction of the Gasification Rate of POM, PP, PA66 and PET in Fire-Like Environments. Fire and Materials, 2012.
 
-- The Validation Guide says the heat flux was 50 kW/m², with aluminium foil and a 2.5 cm layer of Foamglas under the sample.
-- Added by T. Myers in `6f6466646` (17 October 2012). PET was removed the same day (`81fca2c97`) and re-added in `ba93d5fe9` (11 November 2012).
+- The Validation Guide says the heat flux was 50 kW/m², with aluminum foil and a 2.5 cm layer of Foamglas under the sample.
+- Added by T. Myers in `6f6466646` (October 17, 2012). PET was removed the same day (`81fca2c97`) and re-added in `ba93d5fe9` (November 11, 2012).
 - How the time series were reduced is not documented.
 
 ## PBT and glass-filled PBT (`PBT.csv`, `PBTGF.csv`, `PBT_<HF>.csv`, `PBTGF_<HF>.csv`)
 
 - Columns: `Time` (s) and `MLR` (kg/(m²·s), four decimals).
-  - `PBT.csv` and `PBTGF.csv`: gasification apparatus at 50 kW/m². Added in `9c8f7fa7f` (17 October 2011).
-  - `PBT_35/50/70.csv` and `PBTGF_35/50/70.csv`: cone calorimeter at 35, 50, and 70 kW/m². Added in `220cd8169` (12 December 2011, "New data for FAA Polymers").
+  - `PBT.csv` and `PBTGF.csv`: gasification apparatus at 50 kW/m². Added in `9c8f7fa7f` (October 17, 2011).
+  - `PBT_35/50/70.csv` and `PBTGF_35/50/70.csv`: cone calorimeter at 35, 50, and 70 kW/m². Added in `220cd8169` (December 12, 2011, "New data for FAA Polymers").
 - Dataplot: 4 mm.
 - Source:
 
@@ -54,7 +54,7 @@ The same commit deleted `TKG497.csv`, which had been added two weeks earlier in 
 - Dataplot thicknesses: PC 3, 5.5, 5.5, 5.5, and 9 mm. PVC 3, 6, 6, 6, and 9 mm.
 - Source: Stoliarov et al. (2010).
 - The Validation Guide says a 1 cm layer of Kaowool was under the sample.
-- PC was added in `ad7559a73` (7 June 2011). PVC was added in `c8934b15f` (1 August 2011).
+- PC was added in `ad7559a73` (June 7, 2011). PVC was added in `c8934b15f` (August 1, 2011).
 
 ## PEEK, cone calorimeter (`PEEK_50.csv`, `PEEK_70.csv`, `PEEK_90.csv`)
 
@@ -65,7 +65,7 @@ The same commit deleted `TKG497.csv`, which had been added two weeks earlier in 
   > E.S. Oztekin, S.B. Crowley, R.E. Lyon, S.I. Stoliarov, P. Patel, and T.R. Hull. Sources of Variability in Fire Test Data: A Case Study on Poly(aryl ether ether ketone) (PEEK). Combustion and Flame, 159(4):1720–1731, 2012. doi:10.1016/j.combustflame.2011.11.009
 
 - The Validation Guide credits E. Oztekin (FAA) and S. Stoliarov.
-- Added in `cdc8bbce7` (3 January 2012).
+- Added in `cdc8bbce7` (January 3, 2012).
 
 ## Corrugated cardboard, CAPA (`Cardboard_DW_20.csv`, `Cardboard_DW_40.csv`, `Cardboard_DW_60.csv`)
 
@@ -77,7 +77,7 @@ The same commit deleted `TKG497.csv`, which had been added two weeks earlier in 
   > M.R. Semmes, X. Liu, M.B. McKinnon, S.I. Stoliarov, and A. Witkowski. A Model for Oxidative Pyrolysis of Corrugated Cardboard. Fire Safety Science – Proceedings of the 11th International Symposium, pp. 111–123, 2014. doi:10.3801/IAFSS.FSS.11-111
 
 - The Validation Guide (section "Corrugated Cardboard") credits M. McKinnon (University of Maryland).
-- Added in `22a23d892` (25 October 2013). Trailing commas were removed from `Cardboard_DW_20.csv` and `Cardboard_DW_40.csv` in `b2ae3fcb3` (2 October 2025).
+- Added in `22a23d892` (October 25, 2013). Trailing commas were removed from `Cardboard_DW_20.csv` and `Cardboard_DW_40.csv` in `b2ae3fcb3` (October 2, 2025).
 
 ## Notes
 

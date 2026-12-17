@@ -29,7 +29,7 @@ The repo holds 13 tests: Burro 3, 7, 8, 9; Coyote 3, 5, 6; Falcon 1, 3, 4; Mapli
 
 Every height in the file has values for both `u` and `T`, but only the heights listed above were measured for each quantity. As committed in 2016–2017 the files had `NaN` at the other heights. The commits "LNG_Dispersion: Remove NaNs" and "Maplin Sands: Remove NaNs" (December 2025) replaced them with filled values. By comparison with the earlier versions:
 
-- The filled values lie between the neighbouring measurements. Above the highest measurement they repeat it: Burro `u` at 10 m and 15 m equals `u` at 8 m to rounding, and Coyote `T` at 8 m is close to or equal to `T` at 4 m. Coyote `u` at 0.5 m is extrapolated below the 1 m measurement.
+- The filled values lie between the neighboring measurements. Above the highest measurement they repeat it: Burro `u` at 10 m and 15 m equals `u` at 8 m to rounding, and Coyote `T` at 8 m is close to or equal to `T` at 4 m. Coyote `u` at 0.5 m is extrapolated below the 1 m measurement.
 - For Maplin Sands the rows were also changed. The 2017 files had `T` at 1.9 m (14.95 °C, 15.25 °C and 16.15 °C for Trials 27, 34 and 35), which is not in Table 7, and `T` at 4, 7 and 10 m to two decimals. The 2025 files have heights 1, 2, 3, 4, 7 and 10 m with the rounded Table 7 values. The source of the 1.9 m values is not documented.
 - The filling method is not recorded in the commit messages.
 

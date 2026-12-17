@@ -62,5 +62,5 @@ The validation plots use `T_upper` and `Height` of both HGL files, the top and b
 
 ## Notes
 
-- In February 2013, a commit with the message "Add HGL plots for ATF Corridors" added exactly 1.00 m/s to `VEL_BDP_H04` of `ATF_Corridors_242kW_avg.csv` from 0 s to 390 s (for example −1.02 m/s became −0.02 m/s at 0 s). All values after 390 s are NaN. The message does not mention the change. Before the change, the column equalled `VEL_BDP_H04` of Test 3422, which reads −1.02 m/s before ignition.
+- In February 2013, a commit with the message "Add HGL plots for ATF Corridors" added exactly 1.00 m/s to `VEL_BDP_H04` of `ATF_Corridors_242kW_avg.csv` from 0 s to 390 s (for example −1.02 m/s became −0.02 m/s at 0 s). All values after 390 s are NaN. The message does not mention the change. Before the change, the column equaled `VEL_BDP_H04` of Test 3422, which reads −1.02 m/s before ignition.
 - The Validation Guide says probe 1 is the uppermost on the velocity trees. In these files and in the FDS input files, probe 01 is the lowest.

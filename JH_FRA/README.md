@@ -46,15 +46,15 @@ The first row gives the column names and the second the units. `Time` (s) runs f
 
 Processing recorded in the git history:
 
-- 23 Feb 2022: the first version of `01` had 47 channels at about 0.1 s intervals from −60 s to 920 s. Besides the present columns it held wall and ceiling thermocouples, doorway and window gas temperatures, smoke extinction (1/m) and CO₂, CO and soot mass fractions (g/g).
-- 11 Oct 2022 ("Add JH FRA experimental data, NC and plywood"): `01` was replaced by a 10 s version, and `02`, `03`, `11`, `12`, `13`, `21`, `22` and `23` were added.
+- Feb 23, 2022: the first version of `01` had 47 channels at about 0.1 s intervals from −60 s to 920 s. Besides the present columns it held wall and ceiling thermocouples, doorway and window gas temperatures, smoke extinction (1/m) and CO₂, CO and soot mass fractions (g/g).
+- Oct 11, 2022 ("Add JH FRA experimental data, NC and plywood"): `01` was replaced by a 10 s version, and `02`, `03`, `11`, `12`, `13`, `21`, `22` and `23` were added.
   - For `01`, the 10 s values are close to the means of the 0.1 s data over the preceding 10 s, but do not match exactly. The median difference is 0.03 °C for the tree thermocouples, with a maximum of 1.3 °C. The exact procedure is not recorded.
   - The door velocities changed sign relative to the February 2022 version.
-- 27 Apr 2023 ("Updated JH_FRA datasets"): `03A`, `04`, `14` and `24` were added, and `21`, `22` and `23` revised. On the same day:
+- Apr 27, 2023 ("Updated JH_FRA datasets"): `03A`, `04`, `14` and `24` were added, and `21`, `22` and `23` revised. On the same day:
   - "Reduce size …": the files were cut to the present columns and rounded to 0.1.
   - "Fix velocity resolution": the velocities were restored to two decimals.
-- 28 Apr 2023 ("Fix velocity directions"): the signs of the door velocities in `23` were reversed.
-- 25 Sep 2025: the `²` and `°` in the units rows were replaced by plain ASCII ("remove Latin-1/CP1252 encoded characters").
+- Apr 28, 2023 ("Fix velocity directions"): the signs of the door velocities in `23` were reversed.
+- Sep 25, 2025: the `²` and `°` in the units rows were replaced by plain ASCII ("remove Latin-1/CP1252 encoded characters").
 
 Spot checks of the peak `HRR` against the Validation Guide test matrix (from the Hodges et al. report):
 
@@ -81,11 +81,11 @@ For Test 4 the peak is taken before the end of the record; see Notes. For Test 1
 
 This was checked by repeating the reduction from the present compartment files for all 13 tests. Every value agrees within 0.001 °C and 0.001 m, except at t = 0. There the nearly uniform temperatures make the layer height ill-conditioned, and the differences reach 0.54 m in height and 0.04 °C in `T_upper`. With the full-scale compartment height of 2.44 m given in the Validation Guide (scaled for the smaller compartments), the maximum `T_upper` would be 3 °C to 6 °C higher, depending on the test.
 
-The layer files were first added with the compartment files. On 29 Apr 2023 they were removed and added back recomputed ("Remove HGL files", "Add JH_FRA HGL files back"). `T_upper` and `Height` are plotted in the Validation Guide; the dataplot lines for files `04`, `14`, `23` and `24` are switched off.
+The layer files were first added with the compartment files. On Apr 29, 2023, they were removed and added back recomputed ("Remove HGL files", "Add JH_FRA HGL files back"). `T_upper` and `Height` are plotted in the Validation Guide; the dataplot lines for files `04`, `14`, `23` and `24` are switched off.
 
 ## JH_FRA_compartment_01_line.csv
 
-The 11 Oct 2022 version of Test 1 with all 47 channels, written in fixed-width columns with two decimals. The values are identical to that version of `JH_FRA_compartment_01.csv`, except that the door and window velocities have the opposite sign. The file was first added on 4 Apr 2022 ("Line output initial commit") as a copy of the 0.1 s data. Its purpose is not recorded, and no dataplot line uses it.
+The Oct 11, 2022, version of Test 1 with all 47 channels, written in fixed-width columns with two decimals. The values are identical to that version of `JH_FRA_compartment_01.csv`, except that the door and window velocities have the opposite sign. The file was first added on Apr 4, 2022 ("Line output initial commit") as a copy of the 0.1 s data. Its purpose is not recorded, and no dataplot line uses it.
 
 ## Cone calorimeter: JH_FRA_materials_*_cone.csv
 
@@ -110,7 +110,7 @@ Time bases:
 - 1 s: `cps_balsa_facesheet`, `cps_plywood_facesheet`.
 - `plywood`: a 15 s grid with a few extra points.
 
-The files were added on 27 Apr 2023 with up to ten significant digits. The same day they were put onto a 10 s grid and then restored ("Fix entries near end which were affected by averaging", "Fix resolution of time averaged files"). The present values are the original ones rounded to 0.1, at the original times; this was checked for all eight files. The units row of the plywood file was dropped in that process, and a file `cps_balsa_with_facesheet` was added and deleted. Whether each curve is a single test or an average of replicates is not recorded.
+The files were added on Apr 27, 2023, with up to ten significant digits. The same day they were put onto a 10 s grid and then restored ("Fix entries near end which were affected by averaging", "Fix resolution of time averaged files"). The present values are the original ones rounded to 0.1, at the original times; this was checked for all eight files. The units row of the plywood file was dropped in that process, and a file `cps_balsa_with_facesheet` was added and deleted. Whether each curve is a single test or an average of replicates is not recorded.
 
 Identical copies of these eight files are in `exp/Scaling_Pyrolysis`. `FDS_validation_dataplot_inputs.csv` reads those copies, not the files here.
 
@@ -118,12 +118,12 @@ Identical copies of these eight files are in `exp/Scaling_Pyrolysis`. `FDS_valid
 
 `Time (sec)` and `HRR (kW)` for five materials: acrylic, CPS balsa, CPS plywood, phenolic resin fiberglass composite and vinyl ester resin FRP. There are no files for the PVC and PC blends. The Validation Guide states that NFPA 286 samples 1 and 5 are excluded because of material deformation and detachment. The files do not say whether the burner output is included.
 
-Each file has 31 to 72 points at irregular intervals. In the version added on 27 Apr 2023 the times and values were given to six significant figures (e.g. 15.1184 s, 8.83714 kW). That suggests the curves were digitized from plots (inferred); the source figures are not recorded. On the same day the files were averaged onto a 10 s grid and then restored ("Fix times of nfpa 286 measurements after averaging"). The present values are the original ones rounded to 0.1 s and 0.1 kW. In the phenolic file the times are rounded to whole seconds, which leaves 373 s twice. The dataplot lines for these files are switched off.
+Each file has 31 to 72 points at irregular intervals. In the version added on Apr 27, 2023, the times and values were given to six significant figures (e.g. 15.1184 s, 8.83714 kW). That suggests the curves were digitized from plots (inferred); the source figures are not recorded. On the same day the files were averaged onto a 10 s grid and then restored ("Fix times of nfpa 286 measurements after averaging"). The present values are the original ones rounded to 0.1 s and 0.1 kW. In the phenolic file the times are rounded to whole seconds, which leaves 373 s twice. The dataplot lines for these files are switched off.
 
 ## Notes
 
 - The file numbers of the 1:2 and 1:1 scale compartment tests differ from the test numbers in the Hodges et al. report and the Validation Guide; for example, `JH_FRA_compartment_11` is Test 6, and Test 11 is `JH_FRA_compartment_21`.
 - `JH_FRA_compartment_04.csv`: the `HRR` falls to about 2 kW by 920 s and then jumps to 335.3, 935.3 and 945.3 kW in the last three rows (930–950 s). These values are more than ten times the test's peak of 82.6 kW and are present since the file was added. The dataplot lines for Test 4 are switched off.
-- `JH_FRA_compartment_24.csv`: at the time of peak heat release rate the door velocities have the opposite sign to all other tests (`BDVP_DOOR_VEL_1` = +10.14 m/s, `BDVP_DOOR_VEL_6` = −1.74 m/s). The same reversal in file `23` was corrected on 28 Apr 2023.
-- `JH_FRA_compartment_01.csv` ends with a row that has no time and holds only the six door velocities. It appeared on 27 Apr 2023 ("Fix velocity resolution"). `JH_FRA_compartment_01_HGL.csv` correspondingly ends with a row of `NaN`.
+- `JH_FRA_compartment_24.csv`: at the time of peak heat release rate the door velocities have the opposite sign to all other tests (`BDVP_DOOR_VEL_1` = +10.14 m/s, `BDVP_DOOR_VEL_6` = −1.74 m/s). The same reversal in file `23` was corrected on Apr 28, 2023.
+- `JH_FRA_compartment_01.csv` ends with a row that has no time and holds only the six door velocities. It appeared on Apr 27, 2023 ("Fix velocity resolution"). `JH_FRA_compartment_01_HGL.csv` correspondingly ends with a row of `NaN`.
 - The Validation Guide omits the FRP-lined tests (Tests 4, 9 and 14) from validation, because the FRP in these tests was 3.5 mm thick and bench-scale data exist only for 7.0 mm. It models the 1:1 plywood test (Test 13) with 12.7 mm plywood, although the test plan gives 6.35 mm.

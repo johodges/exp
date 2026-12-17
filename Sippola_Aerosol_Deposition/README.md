@@ -49,6 +49,6 @@ Spot checks against the dissertation found no discrepancies. For example:
 History of the file:
 
 - October 2012 (K. Overholt): first added, holding only the steel runs, with one value per run rather than separate values for the two test ducts.
-- 17 February 2020 (commit `39bde473a`, J. Floyd, "Add insulated duct and second measurement location"): the separate test duct values and the insulated runs added.
+- February 17, 2020 (commit `39bde473a`, J. Floyd, "Add insulated duct and second measurement location"): the separate test duct values and the insulated runs added.
 
 At plot time, the dataplot configuration plots the ceiling, wall and floor deposition velocities of each block against air velocity. The script `Utilities/Python/scripts/sippola_aerosol_deposition.py` in the fds repository divides the FDS deposition velocities by its own hard-coded copy of the friction velocities. It does not change the experimental data.

@@ -20,9 +20,9 @@ This was checked by solving the Colebrook equation for every entry: all agree wi
 
 ## moody_fds.csv
 
-Twelve pairs of `Re_H` and `f`, written in Fortran E format (three significant figures). These are friction factors computed by FDS for the turbulent and laminar channel cases. The file was committed by K. McGrattan on 3 May 2009 ("Commit moody cases") and replaced by new results on 25 Jun 2009 ("Change moody input files and commit results"), which is the version in this folder. They are not experimental data.
+Twelve pairs of `Re_H` and `f`, written in Fortran E format (three significant figures). These are friction factors computed by FDS for the turbulent and laminar channel cases. The file was committed by K. McGrattan on May 3, 2009 ("Commit moody cases") and replaced by new results on Jun 25, 2009 ("Change moody input files and commit results"), which is the version in this folder. They are not experimental data.
 
 ## Notes
 
 - Neither file is read by the current plotting script, `fds/Utilities/Python/scripts/fds_moody_chart.py`, which computes the Colebrook curves itself (for RR = 0, 10⁻⁴, 10⁻³, 10⁻² and 10⁻¹) and reads the FDS results from the `out` repository.
-- History: `moody_chart.csv` was added by R. McDermott on 27 Apr 2009 in `fds/Verification/Flowfields/channel` and then `fds/Verification/Flowfields`; the laminar column and the empty row were added on 3 May 2009. Both files were moved to `Validation/Moody_Chart/Experimental_Data` on 16 Sep 2009 ("Move Moody cases from Verification") and to this folder in August 2016, without change.
+- History: `moody_chart.csv` was added by R. McDermott on Apr 27, 2009, in `fds/Verification/Flowfields/channel` and then `fds/Verification/Flowfields`; the laminar column and the empty row were added on May 3, 2009. Both files were moved to `Validation/Moody_Chart/Experimental_Data` on Sep 16, 2009 ("Move Moody cases from Verification") and to this folder in August 2016, without change.

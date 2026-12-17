@@ -46,4 +46,4 @@ The values have two decimal places, are not monotonic, and some fractions exceed
 
 ## Notes
 
-- The file was added on 4 January 2012. The next day (commit `f606efea1`, "Edit Heskestad related files ...") every `z/L` value was divided by a constant factor, different for each fire: about 1.27 for the jet, 1.15 for 62 kW, and 1.42 for 31 kW. The `Q` values were not changed. After the change, `z/L` = 1 at the point where the fraction first reaches about 1 for the 62 kW and 31 kW fires. The reason for the change, and the definition of flame height used, are not recorded.
+- The file was added on January 4, 2012. The next day (commit `f606efea1`, "Edit Heskestad related files ...") every `z/L` value was divided by a constant factor, different for each fire: about 1.27 for the jet, 1.15 for 62 kW, and 1.42 for 31 kW. The `Q` values were not changed. After the change, `z/L` = 1 at the point where the fraction first reaches about 1 for the 62 kW and 31 kW fires. The reason for the change, and the definition of flame height used, are not recorded.

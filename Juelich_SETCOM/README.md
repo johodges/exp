@@ -8,7 +8,7 @@ The paper is not in the Google Drive folder, and none of the values were checked
 
 The Separate Effect Test for Condensation Modeling (SETCOM) facility in Jülich, Germany, is a recirculating duct. Its test section has a water-cooled aluminum plate as the floor, and the other walls are adiabatic. Five experiments in the 4 m test section measured the condensation heat flux from hot, humid air to the plate (Validation Guide). There is one file per experiment, named by the nominal air speed: `setcom_0p8_exp.csv` is 0.8 m/s, and so on.
 
-J. Floyd added the files on 7 January 2020 in a folder named `Setcom` (commit `2e7ebabc1`, "Setcom: Add condensation tests"). They were moved to `Juelich_SETCOM` on 28 January 2020 (commit `079bbd06b`) without changes. The commit messages do not say whether the values were taken from the cited paper (a table or a figure) or supplied by the Jülich group.
+J. Floyd added the files on January 7, 2020, in a folder named `Setcom` (commit `2e7ebabc1`, "Setcom: Add condensation tests"). They were moved to `Juelich_SETCOM` on January 28, 2020 (commit `079bbd06b`) without changes. The commit messages do not say whether the values were taken from the cited paper (a table or a figure) or supplied by the Jülich group.
 
 ## `setcom_<speed>_exp.csv`
 
@@ -28,4 +28,4 @@ The test conditions are not in the files. The Validation Guide gives the followi
 | `setcom_4p2_exp.csv` | 4.2 | 78 | 71 |
 | `setcom_5p2_exp.csv` | 5.2 | 75 | 71 |
 
-The Validation Guide says the plate temperature was measured 1.5 cm inside the aluminum plate along its centreline. The plate surface temperature was then derived from that temperature and the measured heat flux. Neither temperature is in this folder. The derived surface temperatures appear only as `TMP_FRONT` values in the FDS inputs.
+The Validation Guide says the plate temperature was measured 1.5 cm inside the aluminum plate along its centerline. The plate surface temperature was then derived from that temperature and the measured heat flux. Neither temperature is in this folder. The derived surface temperatures appear only as `TMP_FRONT` values in the FDS inputs.

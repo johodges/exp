@@ -17,7 +17,7 @@ S. Hostikka added the six files in June 2022 (commit `76dd21a51`, "Rename BST_FR
 - `Time (s)`: 0 s to the end of the test, at intervals of 60 s. The last time is 7200 s (Test 1), 5400 s (Test 2), 8400 s (Test 3), 12540 s (Test 4), 10140 s (Test 5), and 27060 s (Test 6).
 - `Line 2`, `Line 6`, `Line 10` (°C): gas temperature along crib lines 2 (back of the compartment), 6 (middle), and 10 (front, near the opening).
 
-According to the Validation Guide, the temperatures were measured with 3 mm thermocouples 300 mm below the ceiling, and the average of the three thermocouples at the same position along the compartment is used for validation. Whether the curves in these files were digitized as averages, or digitized for each thermocouple and averaged afterwards, is not recorded.
+According to the Validation Guide, the temperatures were measured with 3 mm thermocouples 300 mm below the ceiling, and the average of the three thermocouples at the same position along the compartment is used for validation. Whether the curves in these files were digitized as averages, or digitized for each thermocouple and averaged afterward, is not recorded.
 
 Since the curves were digitized, the uniform 60 s time step implies that the digitized points were resampled onto that grid. How this was done is not documented.
 

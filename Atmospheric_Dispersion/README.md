@@ -12,7 +12,7 @@ where *I*<sub>b</sub> is a buoyancy length scale and *N*<sub>BV</sub> the Bruntâ
 
 ## `plume_rise.csv`
 
-Columns: `Time` (s) and `z_CL_1`, `z_CL_2`, `z_CL_3` (m), the centreline height for Cases 1 to 3. The file has no units row. The heights, 290 m, 443 m and 224 m, are the approximate values quoted in the Validation Guide. Each is written at t = 400 s and 900 s, the interval over which the validation plots compare it with the simulated plume height. The file was added on 27 February 2019 (`e9d8ef83f`, "FDS Validation: Add plume_rise correlation results").
+Columns: `Time` (s) and `z_CL_1`, `z_CL_2`, `z_CL_3` (m), the centerline height for Cases 1 to 3. The file has no units row. The heights, 290 m, 443 m and 224 m, are the approximate values quoted in the Validation Guide. Each is written at t = 400 s and 900 s, the interval over which the validation plots compare it with the simulated plume height. The file was added on February 27, 2019 (`e9d8ef83f`, "FDS Validation: Add plume_rise correlation results").
 
 ## Notes
 

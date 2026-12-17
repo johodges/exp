@@ -12,7 +12,7 @@ As stated in the FDS Validation Guide:
 - The fire was a 10 cm square propane burner at 1.65 L/min, or 2.5 kW.
 - Each experiment lasted 100 min, followed by a 5 min cool down. The guide's table `tab:NIST_Vent_Study` gives the times at which the windows and vents were opened, and the vent areas and shapes.
 - Two trials were run for Tests 1 to 4. The temperatures differed by less than 1 °C.
-- Tests 10 to 12 used a circular vent. They are not modelled or plotted.
+- Tests 10 to 12 used a circular vent. They are not modeled or plotted.
 
 ## Thermocouple records
 

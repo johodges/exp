@@ -6,7 +6,7 @@ These data are taken from the following paper:
 
 The paper is in the FDS validation test reports folder on Google Drive as `NRCC_Facade_Test_Description.pdf` (a scan, 8 pages). The FDS Validation Guide also cites I. Oleszkiewicz, Fire Exposure to Exterior Walls and Flame Spread on Combustible Cladding, Fire Technology 26(4):357–375, 1990.
 
-The experiments were done by the Fire Research Section of the Institute for Research in Construction, National Research Council of Canada, with propane fires in a compartment of a 3-storey burn facility, venting through one of five window or door openings onto the facade above. `NRCC_Facade_exp.csv` is transcribed from Table 1 of the 1989 paper (journal page 166). It was added in July 2010 ("Add NRCC_Facade cases").
+The experiments were done by the Fire Research Section of the Institute for Research in Construction, National Research Council of Canada, with propane fires in a compartment of a 3-story burn facility, venting through one of five window or door openings onto the facade above. `NRCC_Facade_exp.csv` is transcribed from Table 1 of the 1989 paper (journal page 166). It was added in July 2010 ("Add NRCC_Facade cases").
 
 ## Heat flux to the facade
 

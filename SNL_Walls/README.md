@@ -14,7 +14,7 @@ According to the FDS Validation Guide, Sandia heated two barrier walls, 1.6 m ×
 - `concrete_wall_A_temps_444.csv` to `concrete_wall_E_temps_444.csv`: temperature profiles (°C) through the wall at Locations A to E. `Distance` (m) is the depth from the heated face: 0, 0.0191, 0.0381, 0.0572 and 0.0762 m in the front slab, and 0.127, 0.1461, 0.1651, 0.1842 and 0.2033 m in the back slab. The other columns, `0` to `1.5`, are the profiles at 0 h to 1.5 h in steps of 0.25 h. The unit is inferred: `fds/Utilities/Python/scripts/SNL_Walls.py` builds the corresponding FDS columns, `0.25` to `1.50`, from every ninth row of the FDS profile output, which is written every 100 s, that is, every 900 s up to 5400 s (1.5 h).
 - `SNL_concrete_wall.csv`: `Position` (depth, m) and `Location A` to `Location E` (°C). This is the `0.5` (0.5 h) column of the five profile files, copied exactly.
 
-In the FDS input, Location C is at the centre of the wall, and A, B, D and E are 0.36 m from the centre horizontally and vertically. The validation plots use only Location C.
+In the FDS input, Location C is at the center of the wall, and A, B, D and E are 0.36 m from the center horizontally and vertically. The validation plots use only Location C.
 
 The meaning of the suffix `_444` is not documented. The shroud temperatures level off at about 445 °C, and the FDS input uses `TMP_FRONT=444` for the shroud.
 
@@ -22,7 +22,7 @@ The meaning of the suffix `_444` is not documented. The shroud temperatures leve
 
 - `masonry_wall_shroud_temps.csv`: `Time` (s), 0 s to 6300 s every 300 s, and `S1` to `S9`, the shroud temperatures (°C), as for the concrete wall. A later commit ("Clean junk from file") removed 207 rows from the end of the file. They were empty except for scattered values in the first column (times of 2700 s to 6300 s and numbers between 455.8 and 475.2).
 - `masonry_wall_temps.csv`: `Time (s)`, 0 s to 6300 s every 300 s, and 75 thermocouples (°C). Each name has the form `<row>-<type><n>`:
-  - `L`, `M`, `U`: lower, middle and upper position on the wall (inferred from the FDS input, which places them at heights of −0.43 m, −0.025 m and 0.38 m relative to the centre of the shroud).
+  - `L`, `M`, `U`: lower, middle and upper position on the wall (inferred from the FDS input, which places them at heights of −0.43 m, −0.025 m and 0.38 m relative to the center of the shroud).
   - `H`: heated (front) surface. `C`: back surface.
   - `F`, `M`, `R`: inside the block. According to the Validation Guide, `F` is 16 mm (5/8 in) inside the front surface, `M` is 10 cm (4 in) from the surface, along the flanges, and `R` is 16 mm from the rear surface.
 - `SNL_masonry_wall.csv`: `Location` and `Temperature` (°C) for the same 75 thermocouples. This is the 1800 s row of `masonry_wall_temps.csv`, copied exactly.

@@ -21,7 +21,7 @@ The tests can be assigned to the groups by their initial masses (inferred). The 
 
 In the 2 m tests, `MLR` agrees with a central difference of `Mass`, −(*m*(*t*+1) − *m*(*t*−1))/2, to within 0.007 kg/s. In the 5 m tests it agrees only to within about 0.07 kg/s, so the method used there is not known. The heat fluxes have small offsets before the fire (−1.3 kW/m² to +0.6 kW/m²) that are not removed.
 
-The files were added on 2 January 2015 (`43c24b15a`, "FDS Validation: Add individual experimental datasets for NIST Douglas Firs").
+The files were added on January 2, 2015 (`43c24b15a`, "FDS Validation: Add individual experimental datasets for NIST Douglas Firs").
 
 ## Group averages
 
@@ -33,7 +33,7 @@ The files are `NIST_Douglas_Fir_2_m_14_pc.csv`, `NIST_Douglas_Fir_2_m_49_pc.csv`
 
 It is not documented how the two 2 m averages were formed: which tests went into them, how they were aligned in time, or whether they came from the individual records at all.
 
-The first versions of these files (14 November 2014, `18a8765b6`) held only `Time` and `MLR` at 14 irregularly spaced times (1.0, 4.1, 7.0, 10.0, 12.9 s, …), which suggests a curve digitized from a figure. The current 1 s data with heat fluxes replaced them on 5 December 2014 (`4c13bc0ed`, "FDS Validation: New NIST Douglas Firs results").
+The first versions of these files (November 14, 2014, `18a8765b6`) held only `Time` and `MLR` at 14 irregularly spaced times (1.0, 4.1, 7.0, 10.0, 12.9 s, …), which suggests a curve digitized from a figure. The current 1 s data with heat fluxes replaced them on December 5, 2014 (`4c13bc0ed`, "FDS Validation: New NIST Douglas Firs results").
 
 ## Heat flux gauges
 

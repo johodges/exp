@@ -10,7 +10,7 @@ Neither is in this repository or in the Drive folder of test reports, so the fil
 
 Piles of 1:4 scale wood pallets were burned in a model tunnel 10 m long, 0.6 m wide, and 0.4 m high, with a longitudinal air flow. The upwind pile was ignited, and the fire spread from pile to pile. According to the FDS Validation Guide (Burning Rate chapter), Tests 1, 4, and 12 had a single pile and the others four piles, and the wind speed was 0.3 m/s in Test 1, 0.9 m/s in Test 12, and 0.6 m/s in the other tests. Test 2 was set up differently and is not used, so there is no `Test2.csv`.
 
-K. McGrattan added the files in November 2019: Tests 3, 6, and 9 on 7 November (commit `249024abe`, "Add SP_Wood_Cribs data") and the other eight tests the next day (commit `9fc57cc89`, "SP Wood Cribs: More data"). The commits do not record where the files came from or how they were reduced. The regular 5 s time step and fixed number of decimals suggest a reduced data record rather than values digitized from figures, but this is an inference.
+K. McGrattan added the files in November 2019: Tests 3, 6, and 9 on November 7 (commit `249024abe`, "Add SP_Wood_Cribs data") and the other eight tests the next day (commit `9fc57cc89`, "SP Wood Cribs: More data"). The commits do not record where the files came from or how they were reduced. The regular 5 s time step and fixed number of decimals suggest a reduced data record rather than values digitized from figures, but this is an inference.
 
 ## TestN.csv
 

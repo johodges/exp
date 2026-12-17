@@ -14,4 +14,4 @@ The values are whole degrees. The units row reads `C`, and the validation plots 
 
 The validation plots use the `SmEx` and `LgEx` columns. The `Pine` columns are not used.
 
-The file was added on 1 May 2018 in a folder named `Vegetation` (`0788151c5`). The folder was renamed `Frankman_Vegetation` on 25 April 2022. On 11 December 2025, the quote marks around the column names were removed (`74792c765`). The values have not changed.
+The file was added on May 1, 2018, in a folder named `Vegetation` (`0788151c5`). The folder was renamed `Frankman_Vegetation` on April 25, 2022. On December 11, 2025, the quote marks around the column names were removed (`74792c765`). The values have not changed.

@@ -24,17 +24,17 @@ The file has columns `Position40`, `Diam40`, `Flux40` and `Velo40` for the plane
 How the 40 cm profile was processed:
 
 - The report says the values at each radial distance are averages over the four measuring points at that distance, except at the spray axis.
-- The report says data were analysed only out to a radius of 19.3 cm, because the images from the outer points contained very few drops.
+- The report says data were analyzed only out to a radius of 19.3 cm, because the images from the outer points contained very few drops.
 - The file lists each averaged value at both −r and +r, so the profile is symmetric. The one exception is the velocity at r = ±0.193 m, which is −0.386 m/s on one side and −0.48 m/s on the other.
 
 The 62 cm profile is not symmetric.
 
 History of the file:
 
-- 23 April 2013 (commit `7da29ee26`, T. Sikanen): added. The first line read `% TUT transition region (40 cm) %FM gravitational region (62 cm)`, and diameters were in µm with positive fluxes.
-- 25 October 2013 (commit `ef6ba4235`): diameters converted from µm to m.
-- 28 September 2025 (commit `11f57b49a`): the comment line removed and the flux sign changed to negative.
-- 2 October 2025 (commit `4314d23a2`): blank cells replaced by `NaN`.
+- April 23, 2013 (commit `7da29ee26`, T. Sikanen): added. The first line read `% TUT transition region (40 cm) %FM gravitational region (62 cm)`, and diameters were in µm with positive fluxes.
+- October 25, 2013 (commit `ef6ba4235`): diameters converted from µm to m.
+- September 28, 2025 (commit `11f57b49a`): the comment line removed and the flux sign changed to negative.
+- October 2, 2025 (commit `4314d23a2`): blank cells replaced by `NaN`.
 
 No other values have changed.
 

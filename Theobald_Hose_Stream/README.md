@@ -17,7 +17,7 @@ In the FDS repository, the python script `build_spray_input_files.py` reads `the
 The file has one row per jet, 90 in all, with these columns:
 
 - unnamed first column: the row index, 0 to 89. The input builder uses it as the case number in `Theobald_Test_<n>`.
-- `nozzle`: nozzle 6, 7, 9 or 10. Nozzle 9 was written `9 (Rouse)` until 9 October 2025 (see Notes).
+- `nozzle`: nozzle 6, 7, 9 or 10. Nozzle 9 was written `9 (Rouse)` until October 9, 2025 (see Notes).
 - `nozzle diameter (mm)`: 13, 19 and 25.4 mm for nozzles 7 and 9, and 13.5 mm for nozzles 6 and 10.
 - `dP (bar)`: 2.1, 2.8, 4.1, 4.8 or 6.2 bar. These equal 30, 40, 60, 70 and 90 psi rounded to 0.1 bar, which suggests the pressures were converted from psi.
 - `firing angle (deg.)`: 20° to 45°.
@@ -29,9 +29,9 @@ Ranges, heights and distances are given to 0.1 m. Seventeen of the 20 maximum he
 
 History of the file:
 
-- 13 July 2022: first committed to the fds repository by N. Crump, as `Validation/Theobald_Hose_Stream/FDS_Input_Files/theobald_effect_1981_fds.csv` (fds commit `7dc6a3ac44`).
-- 4 August 2022: added here (commit `085274270`, "added experimental parameters csv"), with identical content.
-- 9 October 2025 (commit `19b6d490b`, "File format issues"): `9 (Rouse)` changed to `9`, `13.0` written as `13`, and `avg. x_b/d_0` shortened to nine significant digits. No values changed.
+- July 13, 2022: first committed to the fds repository by N. Crump, as `Validation/Theobald_Hose_Stream/FDS_Input_Files/theobald_effect_1981_fds.csv` (fds commit `7dc6a3ac44`).
+- August 4, 2022: added here (commit `085274270`, "added experimental parameters csv"), with identical content.
+- October 9, 2025 (commit `19b6d490b`, "File format issues"): `9 (Rouse)` changed to `9`, `13.0` written as `13`, and `avg. x_b/d_0` shortened to nine significant digits. No values changed.
 
 At plot time, `Utilities/Python/scripts/Theobald_Hose_Stream.py` in the fds repository plots the measured against the predicted maximum range, maximum height and horizontal distance to maximum height. It scales the diameter column internally for plotting.
 
@@ -44,7 +44,7 @@ The file `Nozzle_10_shape_factor.csv` was digitized from Fig. 7 of the paper.  D
 
 History of `Table1_relative_shape_factors.csv`:
 
-- 5 August 2022 (commit `80035a13e`): added as `Table1_shape_factors.csv`, with headers `S_f_6, S_f_9, S_f_7`.
+- August 5, 2022 (commit `80035a13e`): added as `Table1_shape_factors.csv`, with headers `S_f_6, S_f_9, S_f_7`.
 - Same day (commit `e4522ecac`): headers changed to `S_f_6/S_f_10` and so on.
 - Same day (commit `0c876ae92`): file renamed, headers changed to the nozzle names `6`, `9(Rouse)`, `7`, and a column `10` added with every value 1.0. That column is not from Table 1. It is the reference nozzle against which the factors are defined, and it lets the builder look up every nozzle by name.
 
@@ -52,6 +52,6 @@ The input builder interpolates both files at the efflux velocity, V = 3.71√p w
 
 ## Notes
 
-- The input builder is now `Validation/Theobald_Hose_Stream/FDS_Input_Files/Build_Input_Files/build_input_files.py` in the fds repository. It was renamed from `build_spray_input_files.py` on 14 July 2022 (fds commit `c495b204c3`).
-- The FDS inputs do not use a break-up length reported in the paper directly. Since 5 August 2022 the builder has set `PRIMARY_BREAKUP_LENGTH` to twice the 50 % break-up length calculated from Eq. (2) with the shape factors above, and the Validation Guide says "twice the value of Z". Earlier versions of the builder used 0.75 and then 1.0 times a length from a simpler form of the correlation.
+- The input builder is now `Validation/Theobald_Hose_Stream/FDS_Input_Files/Build_Input_Files/build_input_files.py` in the fds repository. It was renamed from `build_spray_input_files.py` on July 14, 2022 (fds commit `c495b204c3`).
+- The FDS inputs do not use a break-up length reported in the paper directly. Since August 5, 2022, the builder has set `PRIMARY_BREAKUP_LENGTH` to twice the 50 % break-up length calculated from Eq. (2) with the shape factors above, and the Validation Guide says "twice the value of Z". Earlier versions of the builder used 0.75 and then 1.0 times a length from a simpler form of the correlation.
 - The builder looks up the relative shape factor by the nozzle name in `theobald_effect_1981_fds.csv`, with spaces removed. Since nozzle `9 (Rouse)` was renamed `9` in October 2025, the name no longer matches the column header `9(Rouse)` of `Table1_relative_shape_factors.csv`. Re-running the builder would fail for the nozzle 9 rows. The FDS inputs in the repository were generated before the rename.

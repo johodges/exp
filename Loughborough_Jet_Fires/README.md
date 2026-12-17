@@ -19,7 +19,7 @@ Loughborough University ran six horizontal high-pressure jet fires at Spadeadam,
 Each file has two rows, at `Time` = 0 s and 100 s, with identical values. The time column is not a measurement. All values are steady values. Heat fluxes are in kW/m² (inferred from their magnitudes and the Validation Guide plots).
 
 - `C01`–`C40`: total heat flux to the pipe from the calorimeters on its surface. SAND2026-19311 says the pipe carried 40 calorimeters. The Validation Guide (Heat Flux chapter) has a figure that shows the positions of C01–C08, C12–C21, C25–C30 and C32–C37 on the top, front, bottom and back of the pipe. The positions of C09–C11, C22–C24, C31 and C38–C40 are not shown.
-- `top`, `bottom`, `front`, `back`: SAND2026-19311 says the pipe also carried four radiometers, and that their positions were not reported. These columns appear to be those radiometers, labelled by the face of the pipe (inferred from the names). Dataplot does not use them.
+- `top`, `bottom`, `front`, `back`: SAND2026-19311 says the pipe also carried four radiometers, and that their positions were not reported. These columns appear to be those radiometers, labeled by the face of the pipe (inferred from the names). Dataplot does not use them.
 - `R1`–`R9`: incident heat flux at nine far-field wide-angle radiometers. The Validation Guide lists their positions relative to the pipe center for each test.
 - `L_F`: flame length (m): 19.8, 37.8 and 49.9 m, as in the Validation Guide table. SAND2026-19311 defines it as the horizontal distance from the release point to the edge of the visible flame.
 

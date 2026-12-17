@@ -17,16 +17,16 @@ Columns: `Time` (s) and `Front` (m), the distance of the head fire from the igni
 - C064: 15 m at 27 s, 42 m at 53 s, 100 m at 100 s.
 - F19: 80 m at 56 s, 120 m at 86 s, 200 m at 138 s.
 
-The Validation Guide states that the experimental points were determined from aerial photography. The files were added on 3 November 2014 (`641e735e3`, "FDS Validation: Add CSIRO Grassland Fires").
+The Validation Guide states that the experimental points were determined from aerial photography. The files were added on November 3, 2014 (`641e735e3`, "FDS Validation: Add CSIRO Grassland Fires").
 
 ## Fire perimeters: `Case_C064_flame_position_data.csv`, `Case_F19_flame_position_data.csv`
 
-These are fire perimeters at the same three times as the head fire positions. Each time has a column pair `<t> x` and `<t> y` (m). Here *x* is the downwind distance from the ignition line and *y* the crosswind distance, as labelled by the plotting script. A perimeter has 8 to 19 points. The values carry 13 significant digits and the points are irregularly spaced, so they appear to be digitized from figures. The files were added on 30 November 2020 (`f34f4e694`, "EXP: add CSIRO flame position data"). They are read only by `fds/Utilities/Python/scripts/CSIRO_Grassland_Fires.py`, which overlays them on FDS results for a paper figure and is not run by Firebot.
+These are fire perimeters at the same three times as the head fire positions. Each time has a column pair `<t> x` and `<t> y` (m). Here *x* is the downwind distance from the ignition line and *y* the crosswind distance, as labeled by the plotting script. A perimeter has 8 to 19 points. The values carry 13 significant digits and the points are irregularly spaced, so they appear to be digitized from figures. The files were added on November 30, 2020 (`f34f4e694`, "EXP: add CSIRO flame position data"). They are read only by `fds/Utilities/Python/scripts/CSIRO_Grassland_Fires.py`, which overlays them on FDS results for a paper figure and is not run by Firebot.
 
 ## Head fire depth: `Case_C064_head_depth.csv`, `Case_F19_head_depth.csv`
 
-Columns: `Time` (s) and `Depth` (m). Each file holds a single constant depth at 0 s and 200 s: 7.1 m for C064 and 10 m for F19. The files were added on 24 April 2023 (`63c6de587`, "CSIRO Grassland Fires: add value for head fire depth"). The source of the values is not documented. No script or plot in the fds repository reads them.
+Columns: `Time` (s) and `Depth` (m). Each file holds a single constant depth at 0 s and 200 s: 7.1 m for C064 and 10 m for F19. The files were added on April 24, 2023 (`63c6de587`, "CSIRO Grassland Fires: add value for head fire depth"). The source of the values is not documented. No script or plot in the fds repository reads them.
 
 ## Notes
 
-- For C064 at 53 s, the digitized perimeter reaches *x* = 46.3 m on the centreline, while `Case_C064_exp.csv` gives 42 m. At the other five times, the head fire positions agree with the leading point of the perimeters to within 2.5 m.
+- For C064 at 53 s, the digitized perimeter reaches *x* = 46.3 m on the centerline, while `Case_C064_exp.csv` gives 42 m. At the other five times, the head fire positions agree with the leading point of the perimeters to within 2.5 m.

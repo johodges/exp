@@ -46,9 +46,9 @@ The Validation Guide states that the measured gas temperature near the cables wa
 
 ## Water spray test: `PR2_FES_PA2a.csv` and `PR2_FES_PA2a_ebudget.csv`
 
-`PR2_FES_PA2a.csv` holds 28 channels of the test analysed by Prétrel (2017) and Beji and Prétrel (2023), in the same IRSN naming and units, at 10 s intervals from 0 s to 1250 s. `D_WATER_SPRAY` (L/min) rises from near zero to about 75 L/min at 420 s. It was added on 3 May 2023 (commit `f2e0846`), and the next day all of its data rows were replaced (commit `f9ad843`, "Pretrel data update"). The reason is not given.
+`PR2_FES_PA2a.csv` holds 28 channels of the test analyzed by Prétrel (2017) and Beji and Prétrel (2023), in the same IRSN naming and units, at 10 s intervals from 0 s to 1250 s. `D_WATER_SPRAY` (L/min) rises from near zero to about 75 L/min at 420 s. It was added on May 3, 2023 (commit `f2e0846`), and the next day all of its data rows were replaced (commit `f9ad843`, "Pretrel data update"). The reason is not given.
 
-`PR2_FES_PA2a_ebudget.csv` gives `Q_vent`, `Q_wall`, and `Q_water` (kW) as constant values from 250 s to 400 s and from 500 s to 650 s, separated by a `NaN` row at 450 s. It was added on 4 May 2023 (commit `f215433`, "Pretrel energy budget"). The origin of these values is not documented.
+`PR2_FES_PA2a_ebudget.csv` gives `Q_vent`, `Q_wall`, and `Q_water` (kW) as constant values from 250 s to 400 s and from 500 s to 650 s, separated by a `NaN` row at 450 s. It was added on May 4, 2023 (commit `f215433`, "Pretrel energy budget"). The origin of these values is not documented.
 
 ## Doorway velocity profile: `v_l1_l2.csv`
 

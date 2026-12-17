@@ -15,7 +15,7 @@ As stated in the FDS Validation Guide:
 - Methanol and propane fires of 5.6 kW to 16.8 kW were burned in a 1:20 reduced-scale tunnel at Southwest Jiaotong University, Chengdu, China. The tunnel was 0.45 m wide, 0.23 m high and 20.8 m long, open at both ends, with the burner at its center.
 - All of the fires self-extinguished except the 5.6 kW methanol fire.
 
-The tests are labelled I-1 to I-6. In the FDS input files, I-1 to I-3 burn methanol and I-4 to I-6 burn propane.
+The tests are labeled I-1 to I-6. In the FDS input files, I-1 to I-3 burn methanol and I-4 to I-6 burn propane.
 
 ## Gas concentrations
 

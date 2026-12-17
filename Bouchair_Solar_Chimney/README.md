@@ -19,8 +19,8 @@ The values are those of Table 4.1 (0.1 m inlet) and Table 4.2 (0.4 m inlet) of t
 
 History of the scaling:
 
-- The file was added by K. McGrattan on 25 Nov 2015 with the tabulated values multiplied by 1.4 m.
-- On 14 Oct 2026 ("Bouchair Chimney: Fix scaling error") the values were replaced by the tabulated values multiplied by 1.5 m, the cavity span.
+- The file was added by K. McGrattan on Nov 25, 2015, with the tabulated values multiplied by 1.4 m.
+- On Oct 14, 2026 ("Bouchair Chimney: Fix scaling error") the values were replaced by the tabulated values multiplied by 1.5 m, the cavity span.
 
 The thesis tabulates the mass flow for the same configurations in several places, and the tables do not all agree. Tables 4.25 and 4.26 (printed page 99) differ from Tables 4.1 and 4.2 in five cases (per unit length, kg/(m·s), Table 4.1/4.2 value first):
 
@@ -66,7 +66,7 @@ The area follows Eq. 4.3 without deducting the cavity inlet opening.
 Bouchair excludes 0.5 and 1.0 m gaps from these HTC tables because of
 flow complexity (printed page 103); no experimental HTC is assigned to them.
 
-The file was added by R. McDermott on 15 Oct 2026 ("add heat transfer coefficient data from Bouchair thesis"). The 24 HTC values and mass flows were checked against the text of Tables 4.29 and 4.30 and agree.
+The file was added by R. McDermott on Oct 15, 2026 ("add heat transfer coefficient data from Bouchair thesis"). The 24 HTC values and mass flows were checked against the text of Tables 4.29 and 4.30 and agree.
 
 ## Python comparison plot
 
@@ -86,5 +86,5 @@ uncertainty from the reference figure is not assigned to HTC.
 
 ## Notes
 
-- The FDS Validation Guide (Heat Flux chapter, "Bouchair Solar Chimney") states that the thesis gives the mass flow per unit length of the 1.4 m inlet slot and that the plots show total mass flow. Since the 14 Oct 2026 change the file uses 1.5 m, and the thesis describes the division as by the length of the cavity.
+- The FDS Validation Guide (Heat Flux chapter, "Bouchair Solar Chimney") states that the thesis gives the mass flow per unit length of the 1.4 m inlet slot and that the plots show total mass flow. Since the Oct 14, 2026, change the file uses 1.5 m, and the thesis describes the division as by the length of the cavity.
 - The FDS Validation Guide (Experiment chapter) describes the cavity as 1.5 m wide.

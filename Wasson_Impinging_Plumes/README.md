@@ -28,7 +28,7 @@ The FDS validation plots do not use these files.
 
 ## Average gauge heat flux: wasson_testn_avg.csv
 
-K. McGrattan added these files on 20 February 2025 (commit `bf5a14f05`, "Wasson averages"). Each holds:
+K. McGrattan added these files on February 20, 2025 (commit `bf5a14f05`, "Wasson averages"). Each holds:
 
 - `x` (m): −0.1 and 0.1
 - `HF_gauge` (kW/m²): one value, repeated in every row

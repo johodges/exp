@@ -24,7 +24,7 @@ The paper does not say where in the spray the PDA measurements were made. The Va
 
 All 24 rows agree with Table 2 of the paper. Table 2 is printed as one list for all four nozzles, and its flow, size and velocity columns are offset by one line from the pressure column in the extracted text. Read row by row, it gives exactly the values in the file (for example, nozzle A at 1 bar: 2.8 %, 350 ml/min, 268 µm, 1.2 m/s).
 
-The file has not changed since it was added on 16 March 2010 (commit `cfd5d824d`, S. Hostikka), apart from an SVN property change in 2012 and the move from `Validation/BRE_Spray/Experimental_Data/` in August 2016.
+The file has not changed since it was added on March 16, 2010 (commit `cfd5d824d`, S. Hostikka), apart from an SVN property change in 2012 and the move from `Validation/BRE_Spray/Experimental_Data/` in August 2016.
 
 `BRE_LEMTA_Sprays.py` reads the file without its two header rows. At plot time it plots `dv_50` and `Speed` against pressure for each nozzle, and plots the predicted attenuation against `Attenuation` on a scatter plot shared with the LEMTA data (`../LEMTA_Spray/LEMTA_Spray_Test.csv`).
 
@@ -38,6 +38,6 @@ This is a VTT "Probabilistic Fire Simulator" Excel workbook. Its `Help` sheet gi
 
 Worksheet_B also has columns named `Speed` and `Diam`. These are not the Table 2 values: case 1, for example, has 1 m/s and 353 µm against 1.2 m/s and 268 µm in Table 2. Their origin is not documented. A short notes block on the sheet records sensitivity trials on spray angle and nozzle A speed.
 
-The workbook was added on 24 July 2012 (commit `634b731e7`, "Fixing the input problems in BRE spray cases (Issue 1654)") and updated on 10 May 2013. Its binary content was stripped from the early history and put back on 24 August 2016 (commit `0281cfe1a`).
+The workbook was added on July 24, 2012 (commit `634b731e7`, "Fixing the input problems in BRE spray cases (Issue 1654)") and updated on May 10, 2013. Its binary content was stripped from the early history and put back on August 24, 2016 (commit `0281cfe1a`).
 
 In November 2026 the workbook was replaced in the fds repository by `Validation/BRE_Spray/generate_bre_spray.py` (fds commit `dd6e39481b`). The `CONFIG["experiments"]` list in that script repeats the 24 rows of `BRE_Spray_Test.csv` exactly. Its nozzle parameters (`speed_F`, `speed_n`, `angle_deg`, `diameter_1bar_um`) are model inputs, not measurements.

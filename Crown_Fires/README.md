@@ -17,6 +17,6 @@ The columns are listed below. The descriptions of which values were reported and
 - `U_10` (km/h): open 10 m wind speed, estimated.
 - `ROS` (m/min): observed rate of spread.
 
-The values appear to be transcribed from the tabulated data of the paper, since the file has one row per fire with values rounded as in a table. The table number is not recorded. Two fires have `NaN` for `T_amb` and `RH`. The file was added on 1 November 2019 (`ba9a1737f`, "Crown Fires: Experimental data").
+The values appear to be transcribed from the tabulated data of the paper, since the file has one row per fire with values rounded as in a table. The table number is not recorded. Two fires have `NaN` for `T_amb` and `RH`. The file was added on November 1, 2019 (`ba9a1737f`, "Crown Fires: Experimental data").
 
 The validation plot uses only `U_10` and `ROS`. The FDS simulations do not use the conditions of individual fires: they use generic tree maps (Validation Guide).

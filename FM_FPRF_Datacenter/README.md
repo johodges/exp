@@ -8,7 +8,7 @@ These data are taken from the following reports:
 
 The reports are in the FDS validation test reports folder on Google Drive as
 `FM_FPRF_Datacenter_Test_Report_Phase_1.pdf` (the FM Global test report) and
-`FM_FPRF_Datacenter_Test_Report_Phase_2.pdf` (the Hughes Associates modelling report). Below they are
+`FM_FPRF_Datacenter_Test_Report_Phase_2.pdf` (the Hughes Associates modeling report). Below they are
 called the FM report and the Hughes report. Page numbers are the reports' printed page numbers.
 
 FM Global ran the tests in a data center mock-up with a subfloor, cold aisles, a hot aisle (the

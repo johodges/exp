@@ -6,7 +6,7 @@ The FDS Validation Guide cites the following paper for these data:
 
 The paper is not in the FDS validation test reports folder on Google Drive and was not available for this README, so no values have been checked against it.
 
-According to the FDS Validation Guide, a propane sand burner (0.46 m × 1.15 m) was centred against the back wall at the end of a corridor 2.4 m long and 1.2 m wide, with its top 0.6 m or 1.1 m below the ceiling, at four HRRs each between 100 kW and 400 kW. The gauge heat flux to the ceiling (water-cooled gauges) and the gas temperature below it were measured at four distances from the back wall. The files were added in February 2025, first in a folder misspelled `Lattimer_Cooridor_Ceiling` ("add impinging jet data and McCaffrey spatial"), and renamed two days later. The commit messages do not say where the numbers came from.
+According to the FDS Validation Guide, a propane sand burner (0.46 m × 1.15 m) was centered against the back wall at the end of a corridor 2.4 m long and 1.2 m wide, with its top 0.6 m or 1.1 m below the ceiling, at four HRRs each between 100 kW and 400 kW. The gauge heat flux to the ceiling (water-cooled gauges) and the gas temperature below it were measured at four distances from the back wall. The files were added in February 2025, first in a folder misspelled `Lattimer_Cooridor_Ceiling` ("add impinging jet data and McCaffrey spatial"), and renamed two days later. The commit messages do not say where the numbers came from.
 
 ## Summary of the eight tests
 

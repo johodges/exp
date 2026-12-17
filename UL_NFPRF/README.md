@@ -20,9 +20,9 @@ are transcribed from the report's tables and figures.
 
 - `Time` (s), then one column per thermocouple channel, `1`–`104` (°C). The report (Section 3.1 and
   the caption of Figure 1) gives the channel layout: 1–42 hang in vertical arrays above burner
-  positions A (1–9), B (10–20), C (21–31) and D (32–42); 43–49 run along the vent centreline;
+  positions A (1–9), B (10–20), C (21–31) and D (32–42); 43–49 run along the vent centerline;
   50–65 are near the sprinklers, 10 cm below the ceiling; 66–104 are 5 cm below the ceiling. The
-  sprinkler positions in the report's figures are labelled with the channel number of the nearest
+  sprinkler positions in the report's figures are labeled with the channel number of the nearest
   thermocouple.
 - The interval is mostly 4 s, with occasional 2, 3, 5 or 6 s steps. The report says the data were
   collected at a 2 s scan rate; how the files were thinned is not documented. Records start at 0 s
@@ -40,7 +40,7 @@ No thermocouple records of Series II or the commodity tests are in the repositor
 ## Activation times of the first sprinklers
 
 - `UL_NFPRF_Act_Times.csv` (Series I): `Time-n-c` is the activation time (s) in Test I-*n* of the
-  sprinkler labelled with thermocouple channel *c*, for the four sprinklers around the burner.
+  sprinkler labeled with thermocouple channel *c*, for the four sprinklers around the burner.
   Test I-11 (no sprinklers) is not included; Test I-16 has three. The values are the times printed
   on the plan views of Figures 4–11 of the report, converted from min:s to s (checked against
   Figures 4 and 5).

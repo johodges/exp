@@ -23,7 +23,7 @@ The first row holds the units and the second row the column names, the reverse o
 - `HF1` to `HF6` are gauge heat fluxes (kW/m²). The Validation Guide figure captions place them as follows:
   - `HF1`, `HF3`, and `HF5` are at burner level (1 m above the floor), 2 m, 3 m, and 4 m from the burner center.
   - `HF2`, `HF4`, and `HF6` are 2 m higher (3 m above the floor), at the same distances.
-  - An fds commit of 30 August 2022 records that, per Matt Hoehler of NIST, the gauges measure total, not radiant, heat flux.
+  - An fds commit of August 30, 2022, records that, per Matt Hoehler of NIST, the gauges measure total, not radiant, heat flux.
 - `TCAmb` is the ambient temperature (°C).
 
 ## Notes

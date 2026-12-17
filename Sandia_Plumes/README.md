@@ -18,7 +18,7 @@ O'Hern et al. measured the helium plume with combined PIV and PLIF, giving Favre
 
 - `Sandia_He_1m_U_zpN.csv`, `_W_zpN.csv`: mean radial (`U`) and vertical (`W`) velocity (m/s) against `R` (m).
 - `Sandia_He_1m_YHe_zpN.csv`: mean mass fraction of plume fluid.
-- `Sandia_He_1m_Urms_pN.csv`, `_Wrms_pN.csv`: rms radial and vertical velocity (m/s) and their squares (m²/s²) against `x` (m). The last column, `y (m)`, is the height. The vertical component is labelled `v rms` and `vv`.
+- `Sandia_He_1m_Urms_pN.csv`, `_Wrms_pN.csv`: rms radial and vertical velocity (m/s) and their squares (m²/s²) against `x` (m). The last column, `y (m)`, is the height. The vertical component is labeled `v rms` and `vv`.
 - `Sandia_He_1m_Yrms_pN.csv`: rms plume-fluid mass fraction and its square.
 - `Sandia_He_1m_TKE_zpN.csv`: turbulent kinetic energy (m²/s²). The values agree closely with ½(2 u′² + w′²) computed from the rms files. In other words, the unmeasured horizontal component appears to have been taken equal to the radial one (inferred). Dataplot does not use these files.
 
@@ -37,7 +37,7 @@ Unlike the helium profiles, every methane and hydrogen profile is exactly symmet
 The commits that added or changed data before 2025 are by rmcdermo.
 
 - February 2010: the helium profiles were added as `W2.csv`, `U2.csv`, `YHe2.csv`, `TKE2.csv` and so on. They were renamed in March 2010.
-- February 2010: methane Test 17 profiles were added. On 5 March 2010 they were replaced by different values (commit "updates to methane pool fire experimental data") under the `Test17` names.
+- February 2010: methane Test 17 profiles were added. On March 5, 2010, they were replaced by different values (commit "updates to methane pool fire experimental data") under the `Test17` names.
 - April 2010: Tests 14, 24 and 35 and the Test 24 time history were added.
 - March 2011: the helium rms files and the Test 24 and Test 35 TKE files were added.
 - August 2016: the folder moved from `fds/Validation/Sandia_Plumes/Experimental_Data` to this repo.

@@ -19,7 +19,7 @@ The slope of the line is the rate of spread. The time of 1000 s has no physical 
 
 The rates, with the other parameters of each fire (surface-to-volume ratio `s`, packing ratio `beta`, fuel depth `delta`, wind speed `U`, moisture content `M`, rate of spread `R`), are also in `fds/Validation/USFS_Catchpole/FDS_Input_Files/Test_Matrix.csv`. The README in that folder states that these are the 354 experiments listed in the test matrix in the Appendix of the paper. The slope of every file in this folder agrees with `R` in `Test_Matrix.csv`.
 
-All 354 files were added in one commit (`ee21927e6`, 16 May 2019, "USFS/Catchpole experimental data"), the same day as the FDS input files.
+All 354 files were added in one commit (`ee21927e6`, May 16, 2019, "USFS/Catchpole experimental data"), the same day as the FDS input files.
 
 ## Notes
 

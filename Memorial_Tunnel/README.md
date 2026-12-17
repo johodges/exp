@@ -73,7 +73,7 @@ The Volume 2 test report gives two observations for Test 501:
 
 ## Notes
 
-- In the 17 `VP` files of Volume 2, the columns are labelled with temperature channel names (`TIWC202G`, `TINC301H`, …), although the units row says m/s. The values match the velocity columns of the July 2022 files, where `TINC301A` was labelled `301-U-A2`. The validation plots use `TINC305H` of these files as the velocity at loop 305, elevation H. The `TIWC202` and `TINC214` columns of `VP501.csv` are zero throughout.
+- In the 17 `VP` files of Volume 2, the columns are labeled with temperature channel names (`TIWC202G`, `TINC301H`, …), although the units row says m/s. The values match the velocity columns of the July 2022 files, where `TINC301A` was labeled `301-U-A2`. The validation plots use `TINC305H` of these files as the velocity at loop 305, elevation H. The `TIWC202` and `TINC214` columns of `VP501.csv` are zero throughout.
 - Many records contain values that are not physical. 56 of the 98 heat release rate files contain negative values. There are single-point spikes, for example 1,267 MW at 542.5 s in `HR252B.csv` (a 20 MW test) and 974 MW at 1978.5 s in `HRR624B.csv`. The 2022 hand edits had removed such values from the Volume 2 files, including this spike in Test 624B; the current files keep them.
 - `Raw (Calculated)` is zero throughout in the `HR` files of the 11 tests from 101CR to 109. 145 `CO` columns are zero throughout, and 17 `CO` files (Tests 101CR to 111, 223, 235, 316 and 407B) have a column with an empty name.
 - The record lengths of the data types of a test sometimes differ, for example `TP223.csv` has 460 rows and `QP223.csv` 78. `CO102R1.csv` starts at 167 s.

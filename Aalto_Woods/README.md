@@ -22,7 +22,7 @@ The file `<wood>_<condition>_<q>kW.csv` holds `<wood>` = `pine` (Scots pine) or 
 - `N2`: pyrolysis in nitrogen, at 35 and 50 kW/m². Column `MLRPUA` (kg/(s·m²)), mass loss rate per unit area, written to 0.00001 kg/(s·m²).
 - `smolder`: smoldering in air, at 20 and 30 kW/m² (pine) and 25 and 35 kW/m² (spruce). Column `MLRPUA`, as above.
 
-`Time` (s) runs from 0 at 10 s intervals, with the value at t = 0 set to zero. The files do not say what t = 0 marks. They do not say whether each curve is a single test or an average of repeated tests, or how the mass loss rate was obtained from the mass record. The files were added on 4 December 2022 (`42103a3f2`, commit message "Aalto_Woods"). The validation plots show time in minutes, a conversion done at plot time.
+`Time` (s) runs from 0 at 10 s intervals, with the value at t = 0 set to zero. The files do not say what t = 0 marks. They do not say whether each curve is a single test or an average of repeated tests, or how the mass loss rate was obtained from the mass record. The files were added on December 4, 2022 (`42103a3f2`, commit message "Aalto_Woods"). The validation plots show time in minutes, a conversion done at plot time.
 
 ## Room corner tests
 
@@ -33,4 +33,4 @@ The Validation Guide states that the 100 kW burner output is subtracted from the
 - `Roomcorner_M12.csv` has a uniform 5 s interval from 0 s to 210 s, with values to 0.01 kW. It is not possible to tell from the file whether it was digitized or taken from a data record.
 - `Roomcorner_modified.csv` runs from 0 s to 324 s at irregular times. To within the rounding of the file, 85 of the 88 HRR values are whole multiples of 3.0706 kW, and every time step is a multiple of 0.2221 s. This pixel-sized quantization indicates that the curve was digitized from a figure.
 
-Both files were added on 6 October 2023 (`dddeb681a`, "Add files via upload"). Their line endings were corrected the same day (`51aacb9bb`).
+Both files were added on October 6, 2023 (`dddeb681a`, "Add files via upload"). Their line endings were corrected the same day (`51aacb9bb`).

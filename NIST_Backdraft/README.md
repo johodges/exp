@@ -22,7 +22,7 @@ For each zone there is a temperature, `Upper_Temperature_C` and `Lower_Temperatu
 
 A description file in the source repository, `Backdraft_Two_Zone_CSV_Description.txt`, states that the zone temperatures and gas fractions are averages taken before the door is opened. It does not say which instruments were averaged, over what time window, or how the zone boundary was chosen. None of this is recorded in this repository either.
 
-The file matches the version of `Backdraft_Two_Zone.csv` added to the source repository on 26 July 2022 (commit `d685fb6`, "Added Two Zone Data"). It was checked against the fuel, fire size, flow time, temperature, and fuel fraction columns of all ten rows.
+The file matches the version of `Backdraft_Two_Zone.csv` added to the source repository on July 26, 2022 (commit `d685fb6`, "Added Two Zone Data"). It was checked against the fuel, fire size, flow time, temperature, and fuel fraction columns of all ten rows.
 
 ## Use in FDS
 

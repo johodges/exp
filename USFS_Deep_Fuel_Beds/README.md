@@ -28,7 +28,7 @@ The file has 110 rows, one for each burn number from 28 to 140 (some numbers are
 - `SPREAD`: 1 if the fire spread, 0 if it did not.
 - `BURN_PERCENT` (%): called the "spread percentage" in `build_input_files.py`. The plot script labels it "Measured Fuel Consumption".
 
-History: the file was created in the fds repository on 14 June 2022 as `Validation/Deep_Fuel_Beds/FDS_Input_Files/experiments.csv` (fds commit `28ebc85d2a`) without a header row. The header was added and the file renamed `exp_params.csv` the same day. It was moved to this repository on 4 August 2022 (`df8628f67`).
+History: the file was created in the fds repository on June 14, 2022, as `Validation/Deep_Fuel_Beds/FDS_Input_Files/experiments.csv` (fds commit `28ebc85d2a`) without a header row. The header was added and the file renamed `exp_params.csv` the same day. It was moved to this repository on August 4, 2022 (`df8628f67`).
 
 At plot time, `fds/Utilities/Python/scripts/USFS_Deep_Fuel_Beds.py` compares `BURN_PERCENT` with the fraction of the fuel energy released in each FDS simulation. The script multiplies `SPACING` and `DEPTH` by 2.5 only to build the case names.
 
@@ -47,7 +47,7 @@ The three files group the burns by outcome:
 - `margburn`: 31 burns with `SPREAD` = 0 and `BURN_PERCENT` from 0 to 91.
 - `noburn`: 28 burns with `SPREAD` = 0 and `BURN_PERCENT` = 0, except burn 53 (42 %).
 
-The rule that separates marginal burns from burns without spread is not documented. `BURN_PERCENT` alone does not decide it: burns 103 and 104 are marginal with 0 %, and burn 53 is a no-burn with 42 %. The files were added on 27 June 2022 (`c758e0490`, "Validation: USFS Deep Fuel Beds, added exp csv files"). No script in the fds repository reads them.
+The rule that separates marginal burns from burns without spread is not documented. `BURN_PERCENT` alone does not decide it: burns 103 and 104 are marginal with 0 %, and burn 53 is a no-burn with 42 %. The files were added on June 27, 2022 (`c758e0490`, "Validation: USFS Deep Fuel Beds, added exp csv files"). No script in the fds repository reads them.
 
 ## Notes
 

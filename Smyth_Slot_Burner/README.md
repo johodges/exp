@@ -44,7 +44,7 @@ Profiles of C4H2 and C4H6 are reported in K.C. Smyth, J.H. Miller, R.C. Dorfman,
 
 ## Provenance and Processing
 
-K. McGrattan added the `.txt` files on 11 April 2018 (commit `83b6cd82f`, "Smyth Slot Burner: Add complete data set"). He added the first part of this README the same day. Where the files were obtained is not recorded.
+K. McGrattan added the `.txt` files on April 11, 2018 (commit `83b6cd82f`, "Smyth Slot Burner: Add complete data set"). He added the first part of this README the same day. Where the files were obtained is not recorded.
 
 The `.txt` files share a format:
 

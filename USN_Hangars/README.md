@@ -22,7 +22,7 @@ Page numbers below are the report's printed page numbers. The PDF page is 12 hig
   says why tests 8, 12 and 13 were left out.
 - Columns: `Time` (s), then 60 thermocouple temperatures (°C): `C1`–`C12`, `N1`–`N11`, `W1`–`W11`,
   `S1`–`S10`, `E1`–`E16`. The names and positions are those of Figure 18 (p. 35). `C1` is the ceiling
-  thermocouple above the fire centre. `C2`–`C12` are on the plume centreline and in a cross pattern
+  thermocouple above the fire center. `C2`–`C12` are on the plume centerline and in a cross pattern
   1.52 m to 6.1 m below the ceiling. The other names are ceiling-jet thermocouples, thermocouple trees
   and smoke-filling thermocouples along the four axes. On p. 64 the report gives `C1` and the ring at
   1.5 m and 3.0 m (`N11`, `S10`, `E16`, `W11`, `N10`, `S9`, `E15`, `W10`) as 0.15 m below the
@@ -36,10 +36,10 @@ Page numbers below are the report's printed page numbers. The PDF page is 12 hig
   - The first `C1` value matches the ambient temperature to within 0.6 °C in all eight tests.
   - The peak `C1` value is within 2.4 °C of the "Center Temp. Max." column in seven tests. For
     test 7 the file has 106.5 °C and the table has 101 °C. Exact agreement is not expected. Table 16
-    does not say how that column was obtained, and the centre temperatures the report gives elsewhere
+    does not say how that column was obtained, and the center temperatures the report gives elsewhere
     (Tables 12 and 18) are 90 % of the temperature range over steady burning (p. 64).
 - Spot check against Figure 26 (p. 66), which plots, for tests 4, 5 and 6b, the highest reading of the
-  nine thermocouples within 3.0 m of the centre. The same maximum computed from the files matches
+  nine thermocouples within 3.0 m of the center. The same maximum computed from the files matches
   the figure's magnitudes and main features, such as the test 5 dip around 200–300 s. However, the
   drop in temperature at the end of each test comes about 25–40 s earlier in the files than in the
   figure. The cause was not determined.
@@ -55,9 +55,9 @@ Page numbers below are the report's printed page numbers. The PDF page is 12 hig
 - Columns: `Time ` (s), then 60 thermocouple temperatures (°C), then `Max`. The first two headers,
   `Time ` and `C `, carry a trailing space. The thermocouple names and positions are those of
   Figure 61 (p. 140):
-  - `C` is at the ceiling above the fire centre. `Ca`–`Cd` are on a tree beneath it.
+  - `C` is at the ceiling above the fire center. `Ca`–`Cd` are on a tree beneath it.
   - `N1`–`N2`, `S1`–`S7`, `W1`–`W5` and `E1`–`E7` are along the ceiling, at the distances from the
-    centre marked in the figure.
+    center marked in the figure.
   - Suffixes `a`, `b`, `c` and `d` mean 1.5, 3.0, 4.6 and 6.1 m below the ceiling.
   - `S5d`–`S7d` are in the adjacent bay. `E7a` is on the side wall.
 
@@ -93,7 +93,7 @@ Page numbers below are the report's printed page numbers. The PDF page is 12 hig
 - 2011-04-13, `ce2f5ebf5` (Iceland): empty trailing rows were removed from tests 1, 9, 10 and 11.
 - 2011-06-07, `8f5be4aac` (mcgratta, "Clean up a few USN_Hangar experimental data files"):
   - Hawaii test 3: the row at 580 s was deleted, which leaves a 20 s gap. In that row `C1` read
-    76.2 °C, against 49.9 and 48.4 °C in the neighbouring rows.
+    76.2 °C, against 49.9 and 48.4 °C in the neighboring rows.
   - Hawaii test 5: `C1`–`C12` and `S6`–`S10` from 210 s to 300 s were replaced by `NaN`. The commit
     does not say why. On p. 64 the report says that in test 5 a drop in maximum temperature between
     180 s and 300 s coincided with fire whirls.

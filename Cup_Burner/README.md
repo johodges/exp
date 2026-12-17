@@ -61,7 +61,7 @@ table. It contains no individual measurements.
 - `Cup_burner_exp.csv` was added on 2018-04-15 by dr_jfloyd (commit 06fb5cac6, "Data for new cup
   burner files"). The commit message does not say how the values were compiled.
 - An earlier file, `Cup_burner_data.csv`, added in 2010 with the first Cup_Burner validation cases
-  (commit 6d89cc036, shostikk), held unlabelled MEC values for methane and heptane with He, Ar, N2 and
+  (commit 6d89cc036, shostikk), held unlabeled MEC values for methane and heptane with He, Ar, N2 and
   CO2 (one row of mole fractions and one row whose meaning is not stated). It was removed as unused on
   2022-04-07 (commit 9137bc91f). Several of its values differ from the current file, e.g. methane–Ar
   0.373 versus 0.338 and heptane–Ar 0.4119 versus 0.395.

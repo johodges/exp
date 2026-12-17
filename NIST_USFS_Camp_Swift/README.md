@@ -4,7 +4,7 @@ These data are taken from the following data set:
 
 > B.W. Butler, D.M. Jimenez and C.C. Teske. Camp Swift Fire Experiment 2014: Fire behavior packages and videos. Forest Service Research Data Archive, Fort Collins, Colorado, 2018. https://doi.org/10.2737/RDS-2018-0042
 
-The fires were ignited on 15 January 2014 at Camp Swift, Bastrop County, Texas (archive landing page). The five files are the records of the Fire Behavior Packages (FBPs) in burn block 1 (BB1). They were reduced from the archive's geodatabase by `data_processing/parse_FBP_data.py`, which selects columns, rounds the values and adds a time column. No values are filtered or corrected. The experiment is not described in the FDS Validation Guide, and no plot or script in the fds repository reads these files. The fds repository has FDS inputs for BB1 in `Validation/NIST_USFS_Camp_Swift`.
+The fires were ignited on January 15, 2014, at Camp Swift, Bastrop County, Texas (archive landing page). The five files are the records of the Fire Behavior Packages (FBPs) in burn block 1 (BB1). They were reduced from the archive's geodatabase by `data_processing/parse_FBP_data.py`, which selects columns, rounds the values and adds a time column. No values are filtered or corrected. The experiment is not described in the FDS Validation Guide, and no plot or script in the fds repository reads these files. The fds repository has FDS inputs for BB1 in `Validation/NIST_USFS_Camp_Swift`.
 
 Data from the Camp Swift Fire Experiments can be found via [this storymap](https://usfs.maps.arcgis.com/apps/MapJournal/index.html?appid=aa3726577d9549a2a26b7d000fb98512) or from the [USFS Research Data Archive](https://www.fs.usda.gov/rds/archive).
 

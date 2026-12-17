@@ -16,7 +16,7 @@ None of these publications is in the Google Drive folder, and none was checked a
 
 Every file holds one or more measured curves of droplet size, temperature or velocity against time. Only the Kolaitis files are recorded as digitized, in a commit message. The irregular time values of the Gavin, Maqua and Taflin files suggest that they were digitized too. The origin of the Fujita values is not documented.
 
-J. Floyd added all the files on 1 October 2019 (commit `b3e27d5bf`). The next day (commit `f1cd14a81`) he removed byte-order marks, renamed the `Taflin` column to `d`, removed empty rows and corrected `fujita_T-T0.csv` (see below). The Maqua and Taflin files were renamed to lower case on 2 October 2019.
+J. Floyd added all the files on October 1, 2019 (commit `b3e27d5bf`). The next day (commit `f1cd14a81`) he removed byte-order marks, renamed the `Taflin` column to `d`, removed empty rows and corrected `fujita_T-T0.csv` (see below). The Maqua and Taflin files were renamed to lower case on October 2, 2019.
 
 Each file has a row of column names followed by a row of units.
 
@@ -44,7 +44,7 @@ These are suspended fuel drops in 94 °C air. The `<fuel>` in the file name is o
 
 `d^2` (mm²) is the square of the drop diameter and `T` (°C) is the drop temperature. Both are given at uniform time steps of 2 s, 5 s or 10 s.
 
-The decane and heptane files were re-digitized on 15 June 2023 (commit `4b26ea4a8`, "redigitize Kolaitis plots"). Values changed by up to 0.6 °C and 0.03 mm², and the records were shortened:
+The decane and heptane files were re-digitized on June 15, 2023 (commit `4b26ea4a8`, "redigitize Kolaitis plots"). Values changed by up to 0.6 °C and 0.03 mm², and the records were shortened:
 
 | file | before | after |
 |---|---|---|
@@ -57,7 +57,7 @@ The decane and heptane files were re-digitized on 15 June 2023 (commit `4b26ea4a
 
 The commit message gives no reason for shortening them. The ethanol files are the 2019 versions.
 
-`kolaitis_ethanol_T.csv` is not used. Its plot was removed from the Validation Guide and the dataplot configuration on 15 June 2023 (fds commit `b6fbbe8910`, "Edits to Kolaitis plots"), and the reason is not recorded. Its last point, 94 °C at 50 s, equals the air temperature.
+`kolaitis_ethanol_T.csv` is not used. Its plot was removed from the Validation Guide and the dataplot configuration on June 15, 2023 (fds commit `b6fbbe8910`, "Edits to Kolaitis plots"), and the reason is not recorded. Its last point, 94 °C at 50 s, equals the air temperature.
 
 ## Maqua et al.: `maqua_acetone.csv` and `maqua_ethanol.csv`
 

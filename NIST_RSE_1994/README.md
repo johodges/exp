@@ -14,7 +14,7 @@ The experiments were natural gas fires of 25 kW to 600 kW in a 40 % scale ISO 97
 
 - The points come from Figures 61 to 64 of the report (pages 95 to 98), which plot front and rear CO, CO2, O2 and H2O against heat release rate. The report states that each point is the average concentration recorded between 300 s and 900 s after ignition.
 - The report gives percentages. The file holds volume fractions (percent divided by 100).
-- The axis of Figure 61 is labelled CO concentration in vol. % (wet).
+- The axis of Figure 61 is labeled CO concentration in vol. % (wet).
 - The caption of Figure 64 describes the water concentrations as calculated, not measured.
 
 The digitization is inferred from the irregular, non-monotonic heat release rates. A spot check against Figure 61 confirms the source. The largest front CO value in the file, 0.0363 at 408.5 kW, and the largest rear value, 0.0300 at 564.3 kW, match points in the figure.

@@ -8,7 +8,7 @@ The paper is not in this repository or in the Drive folder of test reports, so t
 
 Heptane (`H`) and methanol (`M`) were burned in square pans with an initial liquid depth of about 4.6 cm. The FDS Validation Guide gives the pan widths as 5.5, 8.0, 10.5, and 15.0 cm. The number in each file name (`5`, `8`, `10`, `15`) appears to be the pan width rounded to whole centimeters. This is inferred from the matching FDS inputs, which use 10 cm and 15 cm pans for `H10` and `H15`.
 
-K. McGrattan added the 16 files on 21 December 2023 (commit `f00a25dbf`, message "LEMTA_UGent_Pool_Fires"). The commit does not say who supplied them or how they were reduced. The uniform time steps suggest they are records from the experiments rather than values digitized from the paper's figures, but this is an inference.
+K. McGrattan added the 16 files on December 21, 2023 (commit `f00a25dbf`, message "LEMTA_UGent_Pool_Fires"). The commit does not say who supplied them or how they were reduced. The uniform time steps suggest they are records from the experiments rather than values digitized from the paper's figures, but this is an inference.
 
 ## Burning rate
 

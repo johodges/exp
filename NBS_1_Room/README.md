@@ -8,7 +8,7 @@ The CFAST Validation Guide gives the sources of these data as:
 
 Neither source is in the FDS validation test reports folder on Google Drive or in the FDS bibliography.
 
-`1Room1.csv` and `1Room6.csv` are from the upholstered furniture tests (Babrauskas); CFAST labels them Tests 1 and 6. `1RWall1.csv` and `1RWall2.csv` are from the bedroom tests with wall burning (Lee); CFAST labels them Wall Burning Tests 1 and 2. The files are time histories of all recorded channels, including several reduced quantities computed by the laboratory. They were added on 12 January 2018 by R. Peacock for CFAST verification and validation (commit `268fb1b`). The commit does not say where the data came from, and the files do not name the original test numbers. Only CFAST uses them.
+`1Room1.csv` and `1Room6.csv` are from the upholstered furniture tests (Babrauskas); CFAST labels them Tests 1 and 6. `1RWall1.csv` and `1RWall2.csv` are from the bedroom tests with wall burning (Lee); CFAST labels them Wall Burning Tests 1 and 2. The files are time histories of all recorded channels, including several reduced quantities computed by the laboratory. They were added on January 12, 2018, by R. Peacock for CFAST verification and validation (commit `268fb1b`). The commit does not say where the data came from, and the files do not name the original test numbers. Only CFAST uses them.
 
 ## Layout
 

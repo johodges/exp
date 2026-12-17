@@ -17,12 +17,12 @@ The files were copied here by `fds/Validation/Scaling_Pyrolysis/FDS_Input_Files/
 
 History in this repository:
 
-- `e6f98beea` (13 June 2023): a first set of 293 files with different names. They were removed in `44177c703` (6 February 2024).
+- `e6f98beea` (June 13, 2023): a first set of 293 files with different names. They were removed in `44177c703` (February 6, 2024).
 - February 2024 (`bbf7a5431`, `d92d54aba`, `26805a1e7`, `ae452cd30`, `5377b7aaf`, `7c9fb9843`, `48ee8078f`): the present sets were added.
-- `703dac8a6` (17 February 2024): an update, mostly renaming RISE files.
-- `9dfb9c017` (6 January 2025, J. Floyd): `FSRI_Feather_Pillow_Feathers-25.csv` replaced (see Notes).
+- `703dac8a6` (February 17, 2024): an update, mostly renaming RISE files.
+- `9dfb9c017` (January 6, 2025, J. Floyd): `FSRI_Feather_Pillow_Feathers-25.csv` replaced (see Notes).
 
-The fds validation has used this folder since fds commit `85ce019ff0` (19 February 2024). Before that, it read `../FSRI_Materials`, `../FPL_Materials`, `../RISE_Materials`, `../JH_NIJ`, `../JH_FRA`, `../Aalto_Woods`, and `../FAA_Polymers`.
+The fds validation has used this folder since fds commit `85ce019ff0` (February 19, 2024). Before that, it read `../FSRI_Materials`, `../FPL_Materials`, `../RISE_Materials`, `../JH_NIJ`, `../JH_FRA`, `../Aalto_Woods`, and `../FAA_Polymers`.
 
 490 data files, by prefix:
 
@@ -51,7 +51,7 @@ All values are in kW/m². In the multi-curve files, the column names are `Time_<
 - `FAA_hdpe.csv`, `FAA_hips.csv`, and `FAA_pmma.csv` hold cone HRRPUA for 3, 8, and 27 mm samples.
   - The columns are `_3_25`, `_8_24`, `_27_23`, `_3_50`, `_8_49`, `_27_46`, `_3_75`, `_8_73`, and `_27_69`. These are the heat fluxes recorded for each thickness.
   - The time points are irregular (for example 8.7, 18.6, 31.4 s), which suggests the curves were digitized from plots.
-  - They were added to the materials repository in commit `357ad42d` ("add faa materials csvs", 6 February 2024). Their origin is not documented.
+  - They were added to the materials repository in commit `357ad42d` ("add faa materials csvs", February 6, 2024). Their origin is not documented.
   - The Validation Guide's FAA property table cites Stoliarov et al. (Combustion and Flame 156, 2009) and Stoliarov et al. (Fire and Materials, 2012) for these materials, and gives the thicknesses as 3.2, 8.1, and 27.0 mm.
 
 ## FPL
@@ -66,7 +66,7 @@ The source is the FSRI Materials and Products Database:
 
 > M. McKinnon, C. Weinschenk, N. Dow, M. DiDomizio, and D. Madrzykowski. Materials and Products Database (Version 1.0.0). Fire Safety Research Institute, UL Research Institutes, 2023.
 
-The raw files come from FSRI's GitHub repository. The materials repository includes it as a submodule, J. Hodges's fork of `ulfsri/fsri_materials_database`. In January 2024 the submodule was pinned at FSRI commit `e7251cf8` (14 December 2023).
+The raw files come from FSRI's GitHub repository. The materials repository includes it as a submodule, J. Hodges's fork of `ulfsri/fsri_materials_database`. In January 2024 the submodule was pinned at FSRI commit `e7251cf8` (December 14, 2023).
 
 `FSRI_<Material>-<HF>.csv` were produced in two steps.
 
@@ -81,7 +81,7 @@ The raw files come from FSRI's GitHub repository. The materials repository inclu
    - It resamples with a step that starts at 15 s and is reduced by 10 % at a time until the energy is within 0.001 %, or the step reaches 1 s.
    - It prepends (0, 0) and (0.9 *t*<sub>ign</sub>, 0). HRRPUA is not rounded.
 
-**Spot check.** These steps were applied to the FSRI PMMA 50 kW/m² tests (R1 to R3, 26 August 2021).
+**Spot check.** These steps were applied to the FSRI PMMA 50 kW/m² tests (R1 to R3, August 26, 2021).
 - The replicate ignition times are 27.25, 28.5, and 27.75 s, so *t*<sub>ign</sub> = 27.75 s, which matches the file.
 - The mean peak is 1251.1 kW/m², against 1250.7 kW/m² in the file.
 

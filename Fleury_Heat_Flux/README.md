@@ -13,7 +13,7 @@ Propane fires of 100 kW to 300 kW on rectangular burners of aspect ratio 1:1, 2:
 `Fleury_<a>t1_<Q>_kW.csv`: burner aspect ratio *a*:1 (1, 2 or 3) and HRR *Q* (100, 150, 200, 250 or 300 kW).
 
 - The first row holds the units and the second row the column names (the reverse of the usual order).
-- `x distance` and `y distance` (m): horizontal distance from the centre of the fire to the front and the side gauges: 0.50, 0.75, 1.00, 1.50 and 2.00 m.
+- `x distance` and `y distance` (m): horizontal distance from the center of the fire to the front and the side gauges: 0.50, 0.75, 1.00, 1.50 and 2.00 m.
 - `f000`, `f050`, `f100`, `f150`: radiant heat flux (kW/m²) at the front gauges, at 0.0 m, 0.5 m, 1.0 m and 1.5 m above the base of the flame (the top of the burner).
 - `s000`, `s050`, `s100`, `s150`: the same for the side gauges.
 - The values are given to 0.01 kW/m².

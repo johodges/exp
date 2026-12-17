@@ -30,7 +30,7 @@ A spot check against Part 2 of the report confirms the time base and the tests:
 
 ## Changes made in this repository
 
-The files were first committed on 3 May 2019 and replaced on 6 May 2019 (commit "New NIST Composite Beam data").
+The files were first committed on May 3, 2019, and replaced on May 6, 2019 (commit "New NIST Composite Beam data").
 
 - The replacement removed columns that are not used in the validation plots. It removed 61, 55, 19, and 24 columns from Tests 2 to 5, for example `WaterTempSE`, `ColETop1`, `RotETemp`, `LTMidTemp`, `FBGTopTemp`, `VD3Temp`, and some section thermocouples (`TC8_11` to `TC8_15`, and so on).
 - Test 5 was shortened from 17040 s to 12945 s.
