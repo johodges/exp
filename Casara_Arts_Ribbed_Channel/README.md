@@ -19,7 +19,7 @@ Four curves, each with its own abscissa; shorter columns are padded with empty c
 - `y/h U prof`, `U prof`: profile of U/U_b above the centre of the rib, from the rib top (y/h = 1) to y/h = 2.78 (52 points).
 - `y/h urms prof`, `urms prof`: profile of u_rms/U_b above the centre of the rib, y/h from 1 to 2.78 (90 points).
 
-The location "centre of the rib" is from a comment in the plotting script; the height of the near-floor line in the experiment is not recorded in the repository.
+The location, x/h = 0 ("center of rib"), is from a comment in the plotting script `ribbed_channel.py`; the height of the near-floor line in the experiment is not recorded in the repository.
 
 ## Notes
 
